@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-09T03:19:06.784Z",
+  "updated_at": "2026-12-09T03:22:50.841Z",
   "release": {
     "version": "2.29.0",
     "built_at": "2026-12-09T03:16:30.000Z",
@@ -116,9 +116,9 @@
     "deploy": {
       "state": "published",
       "started_at": "2026-12-09T03:19:06.784Z",
-      "completed_at": null,
-      "detail": "Publishing userscript, metadata and completed monitor record to main with per-file blob-SHA conflict guards, then updating Drive and refetching GitHub, commit-pinned files, public raw files and Drive for exact byte verification. Browser installation is not claimed.",
-      "scope": "v2.29.0 userscript, metadata, status and regression report"
+      "completed_at": "2026-12-09T03:22:50.841Z",
+      "detail": "Published v2.29.0 userscript, metadata and the 9 December monitor record to main with per-file blob-SHA conflict guards. GitHub main and commit-pinned userscript, metadata and status were refetched through the connected repository and matched the candidate exactly; Drive status and regression-report SHA-256 values also matched the local files exactly. Direct public raw.githubusercontent.com access remained unavailable in the retrieval environment, so deployment is truthfully marked published rather than verified. Browser installation is not claimed.",
+      "scope": "v2.29.0 userscript, metadata, 9 December 2026 monitor record and Drive regression record"
     }
   },
   "scan": {
@@ -209,10 +209,10 @@
       }
     ]
   },
-  "action_required": "Repository and Drive publication of v2.29.0 is in progress. Do not treat this prepared record as browser installation.",
+  "action_required": "No action is required from Gaurev. Production is published as v2.29.0 with 724 commands; GitHub main, commit-pinned repository files and Drive byte/hash readbacks succeeded. Direct public raw endpoint verification is pending because that endpoint was unavailable in the retrieval environment. Only the local userscript can report the version currently running in the browser.",
   "history": [
     {
-      "updated_at": "2026-12-09T03:19:06.784Z",
+      "updated_at": "2026-12-09T03:22:50.841Z",
       "version": "2.29.0",
       "summary": "Added /irl-activation-system for spatial flow, participation, capture, UGC, product truth, accessibility, operations, measurement and content afterlife; 724 commands passed 24 regression checks.",
       "test_state": "passed",
