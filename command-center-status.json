@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-10T02:36:23.538Z",
+  "updated_at": "2026-12-10T02:37:42.443Z",
   "release": {
     "version": "2.29.0",
     "built_at": "2026-12-09T03:16:30.000Z",
@@ -118,8 +118,8 @@
     "deploy": {
       "state": "published",
       "started_at": "2026-12-10T02:36:23.538Z",
-      "completed_at": null,
-      "detail": "Publishing the completed 10 December no-change monitor record to main with a blob-SHA conflict guard, then updating Drive and refetching GitHub, commit-pinned files, public raw files and Drive for exact verification. Browser installation is not claimed.",
+      "completed_at": "2026-12-10T02:37:42.443Z",
+      "detail": "Published the completed 10 December no-change monitor record to main with a blob-SHA conflict guard. GitHub main and commit-pinned userscript, metadata and status were refetched through the connected repository and matched exactly; Drive status and regression-report SHA-256 values also matched the local files exactly. Direct public raw.githubusercontent.com access remained unavailable in the retrieval environment, so deployment is truthfully marked published rather than verified. Browser installation is not claimed.",
       "scope": "10 December 2026 monitor record; production remains v2.29.0"
     }
   },
@@ -213,10 +213,10 @@
       }
     ]
   },
-  "action_required": "Publication of the 10 December no-change monitor record is in progress. Production remains v2.29.0; do not treat this prepared record as browser installation.",
+  "action_required": "No action is required from Gaurev. Production remains v2.29.0 with 724 commands; GitHub main, commit-pinned repository files and Drive byte/hash readbacks succeeded. Direct public raw endpoint verification is pending because that endpoint was unavailable in the retrieval environment. Only the local userscript can report the version currently running in the browser.",
   "history": [
     {
-      "updated_at": "2026-12-10T02:36:23.538Z",
+      "updated_at": "2026-12-10T02:37:42.443Z",
       "version": "2.29.0",
       "summary": "Reviewed Pinterest creator guidance and current Royalberry, Plaidstruck, Hotel-like home and Analog Year signals; no duplicate command added; 724 commands passed 24 checks.",
       "test_state": "passed",
