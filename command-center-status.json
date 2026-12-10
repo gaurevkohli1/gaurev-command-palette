@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-09T03:22:50.841Z",
+  "updated_at": "2026-12-10T02:36:23.538Z",
   "release": {
     "version": "2.29.0",
     "built_at": "2026-12-09T03:16:30.000Z",
@@ -14,52 +14,34 @@
     "scan": {
       "state": "passed",
       "status": "passed",
-      "started_at": "2026-12-09T02:58:00.000Z",
-      "completed_at": "2026-12-09T03:16:30.000Z",
-      "pinterest_status": "Pinterest's official Pinterest Predicts 2027 Newsroom release, full trend report, methodology page and advertiser guidance were checked on 9 December 2026. The 8 December release contains 21 trends under a durable URL-to-IRL shift: people are choosing authentic, self-directed real-life skills, routines, communities, physical media, gatherings and experiences over passive algorithmic copying. Official evidence includes Hard Copy's curated analogue collections, Hobby Hangs and Slumber Squads' hosted offline participation, Apprenticetrips' skill-building travel and DetourCore's deliberate discovery. Pinterest's own Great Offline pop-up also turns Pixiedusted, Extradressed, Slumber Squads and DetourCore into branded physical experiences. The transferable gap is a production system that converts a campaign or trend into a real-world activation with spatial flow, participation, product truth, capture, UGC, accessibility, operations, measurement and content afterlife. The linked public Pinterest boards for Hard Copy, Apprenticetrips and Hobby Hangs were attempted but remained inaccessible in the retrieval environment, so no unsupported board-level visual claim was made.",
-      "chatgpt_status": "Production v2.28.0 with 723 commands, 42 categories and 40 bundles was read from GitHub main and compared with byte-matching Drive status before editing. The catalogue already covers the individual 2027 aesthetics through beauty, palette, pattern, fashion, food, spatial-restyle, analogue, editorial, product, UGC, cinematography, storyboard and trend-to-brand systems. /intent-to-action covers the customer path but not venue flow, participation design, spatial deliverables, capture ownership, permissions, operations, teardown or physical safety boundaries. Added one focused /irl-activation-system command rather than 21 trend-name aliases. The candidate is v2.29.0 with 724 commands; all 24 regression checks passed and every prior userscript byte is preserved apart from the added command and two required version fields.",
+      "started_at": "2026-12-10T02:26:00.000Z",
+      "completed_at": "2026-12-10T02:34:30.000Z",
+      "pinterest_status": "Pinterest's official Pinterest Predicts 2027 Newsroom release, creator implementation guide, current Trends to try page, methodology page and linked public inspiration were checked on 10 December 2026. The newly indexed creator guide recommends refreshing existing Pins that already fit upcoming ideas, adding relevant rising-search language to new and refreshed Pin titles and descriptions, and using only trends that naturally fit the audience. The current creator page features Royalberry Fashion, Plaidstruck Nails, Hotel-like home and Analog Year. These are implementation and seasonal content signals, not new production grammars beyond the 21-trend report reviewed on 9 December. Eight linked public Pinterest inspiration boards were attempted but remained inaccessible in the retrieval environment, so no unsupported board-level visual claim was made.",
+      "chatgpt_status": "Production v2.29.0 with 724 commands, 42 categories and 40 bundles was read from GitHub main and compared with Drive before evaluation. /content-lifecycle-system already covers refreshing, recombining and retiring existing assets; /visual-search-ready covers search descriptors and intent-led variants; /trend-to-brand requires audience and brand fit rather than literal trend copying; /intent-to-action connects discovery to useful action. /emotional-palette covers Royalberry, /surface-pattern-system covers Plaidstruck, /spatial-restyle-system covers hotel-like interiors, and /analog-keepsake plus /zine-editorial-system cover Analog Year. Yesterday's /irl-activation-system already covers the report's URL-to-IRL implementation gap. No command or version change was warranted. All 24 regression checks passed with v2.29.0 byte-identical.",
       "trends": [
-        "Pinterest Predicts 2027 frames the year as URL-to-IRL: authentic self-direction, useful real-life action, skills, routines and community replace passive algorithmic copying",
-        "Wing Woman uses bird motifs, feathers and wing-like beauty details across fashion, makeup, accessories and social occasions",
-        "Cyber Grime combines smudged grunge beauty, metallic cyber details, pierced nails and sharp graphic liner",
-        "Back Story moves expressive accessories and graphics to the waist, hips and lower back",
-        "Moss Boss builds a dark tactile swamp world across tablescapes, beauty, fashion, weddings and food",
-        "Pixiedusted uses storybook sparkle, crystals, duochrome surfaces and soft fantasy shimmer",
-        "Swan Affair turns one sculptural motif into a coherent event world spanning cakes, place settings, lighting, beauty and decor",
-        "Room Service translates hospitality micro-gestures, monograms, amenities and presentation rituals into domestic experience design",
-        "Extradressed revives high-low 2010s blogger styling, stacked accessories, sequins and mixed patterns",
-        "Royalberry treats rich purple and ripe red as a controlled cross-category two-colour system",
-        "Slumber Squads turns adult sleepovers into hosted participatory occasions with coordinated styling, food, play and shareable moments",
-        "Palazzo Pop uses jewel-toned glass, lacquer, vintage Italian references and maximalist entertaining as a theatrical home system",
-        "BEANS elevates an affordable everyday ingredient through recipes, product storytelling, installation and playful art direction",
-        "Plaidstruck scales one grid motif across hair, nails, fashion, upholstery and accessories",
-        "Ancient Abodes favors patina, raw plaster, exposed stone, weathered wood, aged metal and curated artifacts",
-        "Tang It builds appetite and food storytelling around sour contrast, unfamiliar combinations and sensory zing",
-        "Preppy Trekker mixes practical outdoor gear with polished preppy details and urban hiking rituals",
-        "DetourCore values deliberate detours, roadside discovery, analogue navigation and spontaneous group travel",
-        "Hard Copy treats physical media and personal collections as touchable, museum-minded spatial displays",
-        "Apprenticetrips combines travel with workshops, craftsmanship, cultural context and a tangible learned skill",
-        "Hobby Hangs turns analogue making, games and presentation nights into hosted community formats",
-        "Elixir Era makes hydration a customizable visual ritual through fruit, herbs, botanicals, ice and mood-led combinations",
-        "Pinterest's Great Offline shows that trend translation increasingly includes branded physical activation, participation and capture rather than imagery alone",
-        "Pinterest says its annual forecast connects more than 80 billion monthly searches and has achieved 90% accuracy over seven years",
-        "Pinterest's advertiser guidance says its trends last nearly twice as long as trends elsewhere and reports 2026 trend growth in searches, saves and outbound shopping clicks"
+        "Pinterest's creator guidance recommends refreshing existing Pins that already embody upcoming ideas rather than rebuilding every asset from scratch",
+        "Rising-search language should be incorporated into relevant new and refreshed Pin titles and descriptions",
+        "Trend adoption should be audience-fit and intentional rather than literal or universal",
+        "Hobby Hangs remains an offline community and hosted-making signal with favorite-things parties, group hangouts, cozy hobbies, presentation nights and craft nights",
+        "Royalberry remains a controlled red-and-purple system spanning fashion, beauty and interiors",
+        "Wing Woman remains a bird-inspired fashion and beauty signal using feather, pigeon and wing-like details",
+        "Tang It remains a sour-flavor content signal spanning recipes, drinks and product storytelling",
+        "Plaidstruck Nails applies check, gingham and plaid structures to beauty at multiple scales",
+        "Hotel-like home emphasizes hospitality micro-gestures, monograms, organizers, bar carts, robes and personalized stationery",
+        "Analog Year emphasizes scrapbooks, vinyl, printed photographs, books, journals, knitting and other tactile hobbies",
+        "Pinterest continues to position 2027 as real-life, offline and IRL, with trends intended to have longer runway than short-lived social spikes"
       ],
-      "commands_added": [
-        "/irl-activation-system"
-      ],
+      "commands_added": [],
       "commands_updated": [],
       "skipped": [
-        "No Wing Woman, Cyber Grime, Back Story, Moss Boss, Pixiedusted, Extradressed or Preppy Trekker aliases because existing beauty, fashion, material, palette and trend-to-brand workflows cover their reusable visual grammar",
-        "No Swan Affair, Slumber Squads, Hobby Hangs or Room Service aliases because the new /irl-activation-system plus existing event, spatial, social and hospitality-capable commands cover the production method without naming transient motifs",
-        "No Royalberry alias because /emotional-palette and brand, beauty, fashion and spatial systems already cover disciplined two-colour application",
-        "No Palazzo Pop or Ancient Abodes aliases because existing spatial-restyle, theatrical-opulence, material, lighting, set and heritage-capable workflows already cover the reusable direction",
-        "No BEANS, Tang It or Elixir Era aliases because existing food, beverage, product, sensory, UGC and campaign systems already cover ingredient-led storytelling without unsafe or invented claims",
-        "No Plaidstruck alias because /surface-pattern-system already covers repeat architecture, scale, cross-surface application and pattern QA",
-        "No DetourCore alias because /roadtrip-ugc, /intent-to-action and existing travel, location, storyboard and cinematography commands cover the transferable method",
-        "No Hard Copy alias because /analog-keepsake, /zine-editorial-system, spatial, layout and lifestyle systems already cover physical-media storytelling; its broader activation lesson is captured by /irl-activation-system",
-        "No Apprenticetrips alias because existing research, tutorial, travel, craft, editorial and content-lifecycle workflows cover skill-led travel storytelling",
-        "No visual claims were derived from the linked Hard Copy, Apprenticetrips and Hobby Hangs public Pinterest boards because they were inaccessible in the retrieval environment"
+        "No Pinterest SEO or search-refresh command because /content-lifecycle-system, /visual-search-ready, /catalog-creative-system and existing copy, research and social commands already cover asset refresh, descriptors, titles, descriptions and destination alignment",
+        "No Royalberry alias because /emotional-palette and existing palette, fashion, beauty, interior and brand systems already cover disciplined two-colour translation",
+        "No Plaidstruck Nails alias because /surface-pattern-system and /beauty-trend-system already cover repeat geometry, scale, placement, recreation and cross-format adaptation",
+        "No Hotel-like home alias because /spatial-restyle-system and existing hospitality, lifestyle, image-editing and interior commands already cover the transferable method",
+        "No Analog Year alias because /analog-keepsake, /zine-editorial-system, /content-lifecycle-system and existing collage, print and social commands already cover tactile memory-making and physical-media storytelling",
+        "No Hobby Hangs, Wing Woman or Tang It aliases because yesterday's full 2027 report review already mapped them to existing activation, beauty, food, UGC, product and trend-to-brand workflows",
+        "No additional IRL command because /irl-activation-system already covers spatial flow, participation, product truth, capture, UGC, accessibility, operations, measurement and content afterlife",
+        "No visual claims were derived from the eight linked public Pinterest inspiration boards that were inaccessible in the retrieval environment"
       ],
       "sources": [
         {
@@ -68,108 +50,110 @@
           "status": "accessed"
         },
         {
-          "title": "Pinterest Business — Pinterest Predicts 2027 trends people live, not just like",
-          "url": "https://business.pinterest.com/en-in/blog/pinterest-predicts-2027-trends-people-live-not-just-like/",
+          "title": "Pinterest Create — 3 ways to use Pinterest Predicts to level up your 2027 content",
+          "url": "https://create.pinterest.com/blog/2027-pinterest-predicts-trends-and-content-ideas/",
+          "status": "accessed"
+        },
+        {
+          "title": "Pinterest Create — Trends to try",
+          "url": "https://create.pinterest.com/creators/trends/",
           "status": "accessed"
         },
         {
           "title": "Pinterest Business — The making of Pinterest Predicts 2027",
-          "url": "https://business.pinterest.com/cs/pinterest-predicts/about/",
+          "url": "https://business.pinterest.com/en-in/pinterest-predicts/about/",
           "status": "accessed"
-        },
-        {
-          "title": "Pinterest Business — Pinterest Predicts 2027 full report",
-          "url": "https://business.pinterest.com/pdf/pinterest-predicts/2027-trend-report/",
-          "status": "accessed"
-        },
-        {
-          "title": "Pinterest public inspiration — Hard Copy",
-          "url": "https://www.pinterest.com/PinterestPredicts/hard-copy-is-for-analog-lovers/",
-          "status": "inaccessible in retrieval environment"
-        },
-        {
-          "title": "Pinterest public inspiration — Apprenticetrips",
-          "url": "https://www.pinterest.com/PinterestPredicts/apprenticetrips-for-your-2027-bucket-list/",
-          "status": "inaccessible in retrieval environment"
         },
         {
           "title": "Pinterest public inspiration — Hobby Hangs",
           "url": "https://www.pinterest.com/PinterestPredicts/hobby-hangs-are-the-new-house-party/",
           "status": "inaccessible in retrieval environment"
+        },
+        {
+          "title": "Pinterest public inspiration — Royalberry",
+          "url": "https://www.pinterest.com/PinterestPredicts/the-royalberry-fashion-edit/",
+          "status": "inaccessible in retrieval environment"
+        },
+        {
+          "title": "Pinterest public inspiration — Wing Woman",
+          "url": "https://www.pinterest.com/PinterestPredicts/flock-to-the-wing-woman-aesthetic/",
+          "status": "inaccessible in retrieval environment"
+        },
+        {
+          "title": "Pinterest public inspiration — Tang It",
+          "url": "https://www.pinterest.com/PinterestPredicts/tang-it-sour-recipes/",
+          "status": "inaccessible in retrieval environment"
+        },
+        {
+          "title": "Pinterest public inspiration — Plaidstruck Nails",
+          "url": "https://www.pinterest.com/beauty/plaid-nails-are-the-mani-to-try/",
+          "status": "inaccessible in retrieval environment"
+        },
+        {
+          "title": "Pinterest public inspiration — Hotel-like home",
+          "url": "https://www.pinterest.com/PinterestPredicts/finishing-touches-for-a-hotel-like-home/",
+          "status": "inaccessible in retrieval environment"
+        },
+        {
+          "title": "Pinterest public inspiration — Analog Year",
+          "url": "https://www.pinterest.com/PinterestPredicts/your-analog-year-vision-board/",
+          "status": "inaccessible in retrieval environment"
         }
       ]
     },
     "build": {
-      "state": "passed",
-      "started_at": "2026-12-09T03:12:00.000Z",
-      "completed_at": "2026-12-09T03:16:30.000Z",
-      "detail": "Added /irl-activation-system, bumped userscript and System Monitor versions to v2.29.0, and regenerated metadata exactly from the userscript header. All 723 prior commands, settings, personal creative intelligence and 40 bundle mappings were preserved.",
-      "scope": "v2.29.0 candidate; 724 commands; 42 categories; 40 executable bundle mappings"
+      "state": "skipped",
+      "started_at": null,
+      "completed_at": null,
+      "detail": "No command or code change was warranted. Production v2.29.0 was preserved byte-for-byte, so no version bump or metadata regeneration was performed.",
+      "scope": "v2.29.0 unchanged; 724 commands; 42 categories; 40 executable bundle mappings"
     },
     "test": {
       "state": "passed",
-      "started_at": "2026-12-09T03:16:30.000Z",
-      "completed_at": "2026-12-09T03:19:06.784Z",
-      "detail": "All 24 checks passed: syntax, dual version sync, exact metadata parity, byte-exact prior userscript preservation, prior catalogue preservation, exact counts, unique names, bundle/reference stability, IRL activation scope, journey, operations, safety and truth controls, settings, recent commands, runtime monitor and updater anchors.",
-      "scope": "24/24 checks; v2.29.0; 724 commands; SHA-256 21aa1a1093fcc971b653c4329afc5be3440bf70f817aea89a5942acabd15f01a"
+      "started_at": "2026-12-10T02:34:30.000Z",
+      "completed_at": "2026-12-10T02:36:23.538Z",
+      "detail": "All 24 checks passed: syntax, dual version sync, exact metadata parity, catalogue and recent-command preservation, exact counts, unique names, bundle/reference stability, IRL activation presence, scope, journey and safety, settings, release SHA/schema, mirrored scan compatibility, history ordering and runtime monitor/updater anchors.",
+      "scope": "24/24 checks; v2.29.0 unchanged; 724 commands preserved; SHA-256 21aa1a1093fcc971b653c4329afc5be3440bf70f817aea89a5942acabd15f01a"
     },
     "deploy": {
       "state": "published",
-      "started_at": "2026-12-09T03:19:06.784Z",
-      "completed_at": "2026-12-09T03:22:50.841Z",
-      "detail": "Published v2.29.0 userscript, metadata and the 9 December monitor record to main with per-file blob-SHA conflict guards. GitHub main and commit-pinned userscript, metadata and status were refetched through the connected repository and matched the candidate exactly; Drive status and regression-report SHA-256 values also matched the local files exactly. Direct public raw.githubusercontent.com access remained unavailable in the retrieval environment, so deployment is truthfully marked published rather than verified. Browser installation is not claimed.",
-      "scope": "v2.29.0 userscript, metadata, 9 December 2026 monitor record and Drive regression record"
+      "started_at": "2026-12-10T02:36:23.538Z",
+      "completed_at": null,
+      "detail": "Publishing the completed 10 December no-change monitor record to main with a blob-SHA conflict guard, then updating Drive and refetching GitHub, commit-pinned files, public raw files and Drive for exact verification. Browser installation is not claimed.",
+      "scope": "10 December 2026 monitor record; production remains v2.29.0"
     }
   },
   "scan": {
     "state": "passed",
     "status": "passed",
-    "started_at": "2026-12-09T02:58:00.000Z",
-    "completed_at": "2026-12-09T03:16:30.000Z",
-    "pinterest_status": "Pinterest's official Pinterest Predicts 2027 Newsroom release, full trend report, methodology page and advertiser guidance were checked on 9 December 2026. The 8 December release contains 21 trends under a durable URL-to-IRL shift: people are choosing authentic, self-directed real-life skills, routines, communities, physical media, gatherings and experiences over passive algorithmic copying. Official evidence includes Hard Copy's curated analogue collections, Hobby Hangs and Slumber Squads' hosted offline participation, Apprenticetrips' skill-building travel and DetourCore's deliberate discovery. Pinterest's own Great Offline pop-up also turns Pixiedusted, Extradressed, Slumber Squads and DetourCore into branded physical experiences. The transferable gap is a production system that converts a campaign or trend into a real-world activation with spatial flow, participation, product truth, capture, UGC, accessibility, operations, measurement and content afterlife. The linked public Pinterest boards for Hard Copy, Apprenticetrips and Hobby Hangs were attempted but remained inaccessible in the retrieval environment, so no unsupported board-level visual claim was made.",
-    "chatgpt_status": "Production v2.28.0 with 723 commands, 42 categories and 40 bundles was read from GitHub main and compared with byte-matching Drive status before editing. The catalogue already covers the individual 2027 aesthetics through beauty, palette, pattern, fashion, food, spatial-restyle, analogue, editorial, product, UGC, cinematography, storyboard and trend-to-brand systems. /intent-to-action covers the customer path but not venue flow, participation design, spatial deliverables, capture ownership, permissions, operations, teardown or physical safety boundaries. Added one focused /irl-activation-system command rather than 21 trend-name aliases. The candidate is v2.29.0 with 724 commands; all 24 regression checks passed and every prior userscript byte is preserved apart from the added command and two required version fields.",
+    "started_at": "2026-12-10T02:26:00.000Z",
+    "completed_at": "2026-12-10T02:34:30.000Z",
+    "pinterest_status": "Pinterest's official Pinterest Predicts 2027 Newsroom release, creator implementation guide, current Trends to try page, methodology page and linked public inspiration were checked on 10 December 2026. The newly indexed creator guide recommends refreshing existing Pins that already fit upcoming ideas, adding relevant rising-search language to new and refreshed Pin titles and descriptions, and using only trends that naturally fit the audience. The current creator page features Royalberry Fashion, Plaidstruck Nails, Hotel-like home and Analog Year. These are implementation and seasonal content signals, not new production grammars beyond the 21-trend report reviewed on 9 December. Eight linked public Pinterest inspiration boards were attempted but remained inaccessible in the retrieval environment, so no unsupported board-level visual claim was made.",
+    "chatgpt_status": "Production v2.29.0 with 724 commands, 42 categories and 40 bundles was read from GitHub main and compared with Drive before evaluation. /content-lifecycle-system already covers refreshing, recombining and retiring existing assets; /visual-search-ready covers search descriptors and intent-led variants; /trend-to-brand requires audience and brand fit rather than literal trend copying; /intent-to-action connects discovery to useful action. /emotional-palette covers Royalberry, /surface-pattern-system covers Plaidstruck, /spatial-restyle-system covers hotel-like interiors, and /analog-keepsake plus /zine-editorial-system cover Analog Year. Yesterday's /irl-activation-system already covers the report's URL-to-IRL implementation gap. No command or version change was warranted. All 24 regression checks passed with v2.29.0 byte-identical.",
     "trends": [
-      "Pinterest Predicts 2027 frames the year as URL-to-IRL: authentic self-direction, useful real-life action, skills, routines and community replace passive algorithmic copying",
-      "Wing Woman uses bird motifs, feathers and wing-like beauty details across fashion, makeup, accessories and social occasions",
-      "Cyber Grime combines smudged grunge beauty, metallic cyber details, pierced nails and sharp graphic liner",
-      "Back Story moves expressive accessories and graphics to the waist, hips and lower back",
-      "Moss Boss builds a dark tactile swamp world across tablescapes, beauty, fashion, weddings and food",
-      "Pixiedusted uses storybook sparkle, crystals, duochrome surfaces and soft fantasy shimmer",
-      "Swan Affair turns one sculptural motif into a coherent event world spanning cakes, place settings, lighting, beauty and decor",
-      "Room Service translates hospitality micro-gestures, monograms, amenities and presentation rituals into domestic experience design",
-      "Extradressed revives high-low 2010s blogger styling, stacked accessories, sequins and mixed patterns",
-      "Royalberry treats rich purple and ripe red as a controlled cross-category two-colour system",
-      "Slumber Squads turns adult sleepovers into hosted participatory occasions with coordinated styling, food, play and shareable moments",
-      "Palazzo Pop uses jewel-toned glass, lacquer, vintage Italian references and maximalist entertaining as a theatrical home system",
-      "BEANS elevates an affordable everyday ingredient through recipes, product storytelling, installation and playful art direction",
-      "Plaidstruck scales one grid motif across hair, nails, fashion, upholstery and accessories",
-      "Ancient Abodes favors patina, raw plaster, exposed stone, weathered wood, aged metal and curated artifacts",
-      "Tang It builds appetite and food storytelling around sour contrast, unfamiliar combinations and sensory zing",
-      "Preppy Trekker mixes practical outdoor gear with polished preppy details and urban hiking rituals",
-      "DetourCore values deliberate detours, roadside discovery, analogue navigation and spontaneous group travel",
-      "Hard Copy treats physical media and personal collections as touchable, museum-minded spatial displays",
-      "Apprenticetrips combines travel with workshops, craftsmanship, cultural context and a tangible learned skill",
-      "Hobby Hangs turns analogue making, games and presentation nights into hosted community formats",
-      "Elixir Era makes hydration a customizable visual ritual through fruit, herbs, botanicals, ice and mood-led combinations",
-      "Pinterest's Great Offline shows that trend translation increasingly includes branded physical activation, participation and capture rather than imagery alone",
-      "Pinterest says its annual forecast connects more than 80 billion monthly searches and has achieved 90% accuracy over seven years",
-      "Pinterest's advertiser guidance says its trends last nearly twice as long as trends elsewhere and reports 2026 trend growth in searches, saves and outbound shopping clicks"
+      "Pinterest's creator guidance recommends refreshing existing Pins that already embody upcoming ideas rather than rebuilding every asset from scratch",
+      "Rising-search language should be incorporated into relevant new and refreshed Pin titles and descriptions",
+      "Trend adoption should be audience-fit and intentional rather than literal or universal",
+      "Hobby Hangs remains an offline community and hosted-making signal with favorite-things parties, group hangouts, cozy hobbies, presentation nights and craft nights",
+      "Royalberry remains a controlled red-and-purple system spanning fashion, beauty and interiors",
+      "Wing Woman remains a bird-inspired fashion and beauty signal using feather, pigeon and wing-like details",
+      "Tang It remains a sour-flavor content signal spanning recipes, drinks and product storytelling",
+      "Plaidstruck Nails applies check, gingham and plaid structures to beauty at multiple scales",
+      "Hotel-like home emphasizes hospitality micro-gestures, monograms, organizers, bar carts, robes and personalized stationery",
+      "Analog Year emphasizes scrapbooks, vinyl, printed photographs, books, journals, knitting and other tactile hobbies",
+      "Pinterest continues to position 2027 as real-life, offline and IRL, with trends intended to have longer runway than short-lived social spikes"
     ],
-    "commands_added": [
-      "/irl-activation-system"
-    ],
+    "commands_added": [],
     "commands_updated": [],
     "skipped": [
-      "No Wing Woman, Cyber Grime, Back Story, Moss Boss, Pixiedusted, Extradressed or Preppy Trekker aliases because existing beauty, fashion, material, palette and trend-to-brand workflows cover their reusable visual grammar",
-      "No Swan Affair, Slumber Squads, Hobby Hangs or Room Service aliases because the new /irl-activation-system plus existing event, spatial, social and hospitality-capable commands cover the production method without naming transient motifs",
-      "No Royalberry alias because /emotional-palette and brand, beauty, fashion and spatial systems already cover disciplined two-colour application",
-      "No Palazzo Pop or Ancient Abodes aliases because existing spatial-restyle, theatrical-opulence, material, lighting, set and heritage-capable workflows already cover the reusable direction",
-      "No BEANS, Tang It or Elixir Era aliases because existing food, beverage, product, sensory, UGC and campaign systems already cover ingredient-led storytelling without unsafe or invented claims",
-      "No Plaidstruck alias because /surface-pattern-system already covers repeat architecture, scale, cross-surface application and pattern QA",
-      "No DetourCore alias because /roadtrip-ugc, /intent-to-action and existing travel, location, storyboard and cinematography commands cover the transferable method",
-      "No Hard Copy alias because /analog-keepsake, /zine-editorial-system, spatial, layout and lifestyle systems already cover physical-media storytelling; its broader activation lesson is captured by /irl-activation-system",
-      "No Apprenticetrips alias because existing research, tutorial, travel, craft, editorial and content-lifecycle workflows cover skill-led travel storytelling",
-      "No visual claims were derived from the linked Hard Copy, Apprenticetrips and Hobby Hangs public Pinterest boards because they were inaccessible in the retrieval environment"
+      "No Pinterest SEO or search-refresh command because /content-lifecycle-system, /visual-search-ready, /catalog-creative-system and existing copy, research and social commands already cover asset refresh, descriptors, titles, descriptions and destination alignment",
+      "No Royalberry alias because /emotional-palette and existing palette, fashion, beauty, interior and brand systems already cover disciplined two-colour translation",
+      "No Plaidstruck Nails alias because /surface-pattern-system and /beauty-trend-system already cover repeat geometry, scale, placement, recreation and cross-format adaptation",
+      "No Hotel-like home alias because /spatial-restyle-system and existing hospitality, lifestyle, image-editing and interior commands already cover the transferable method",
+      "No Analog Year alias because /analog-keepsake, /zine-editorial-system, /content-lifecycle-system and existing collage, print and social commands already cover tactile memory-making and physical-media storytelling",
+      "No Hobby Hangs, Wing Woman or Tang It aliases because yesterday's full 2027 report review already mapped them to existing activation, beauty, food, UGC, product and trend-to-brand workflows",
+      "No additional IRL command because /irl-activation-system already covers spatial flow, participation, product truth, capture, UGC, accessibility, operations, measurement and content afterlife",
+      "No visual claims were derived from the eight linked public Pinterest inspiration boards that were inaccessible in the retrieval environment"
     ],
     "sources": [
       {
@@ -178,39 +162,66 @@
         "status": "accessed"
       },
       {
-        "title": "Pinterest Business — Pinterest Predicts 2027 trends people live, not just like",
-        "url": "https://business.pinterest.com/en-in/blog/pinterest-predicts-2027-trends-people-live-not-just-like/",
+        "title": "Pinterest Create — 3 ways to use Pinterest Predicts to level up your 2027 content",
+        "url": "https://create.pinterest.com/blog/2027-pinterest-predicts-trends-and-content-ideas/",
+        "status": "accessed"
+      },
+      {
+        "title": "Pinterest Create — Trends to try",
+        "url": "https://create.pinterest.com/creators/trends/",
         "status": "accessed"
       },
       {
         "title": "Pinterest Business — The making of Pinterest Predicts 2027",
-        "url": "https://business.pinterest.com/cs/pinterest-predicts/about/",
+        "url": "https://business.pinterest.com/en-in/pinterest-predicts/about/",
         "status": "accessed"
-      },
-      {
-        "title": "Pinterest Business — Pinterest Predicts 2027 full report",
-        "url": "https://business.pinterest.com/pdf/pinterest-predicts/2027-trend-report/",
-        "status": "accessed"
-      },
-      {
-        "title": "Pinterest public inspiration — Hard Copy",
-        "url": "https://www.pinterest.com/PinterestPredicts/hard-copy-is-for-analog-lovers/",
-        "status": "inaccessible in retrieval environment"
-      },
-      {
-        "title": "Pinterest public inspiration — Apprenticetrips",
-        "url": "https://www.pinterest.com/PinterestPredicts/apprenticetrips-for-your-2027-bucket-list/",
-        "status": "inaccessible in retrieval environment"
       },
       {
         "title": "Pinterest public inspiration — Hobby Hangs",
         "url": "https://www.pinterest.com/PinterestPredicts/hobby-hangs-are-the-new-house-party/",
         "status": "inaccessible in retrieval environment"
+      },
+      {
+        "title": "Pinterest public inspiration — Royalberry",
+        "url": "https://www.pinterest.com/PinterestPredicts/the-royalberry-fashion-edit/",
+        "status": "inaccessible in retrieval environment"
+      },
+      {
+        "title": "Pinterest public inspiration — Wing Woman",
+        "url": "https://www.pinterest.com/PinterestPredicts/flock-to-the-wing-woman-aesthetic/",
+        "status": "inaccessible in retrieval environment"
+      },
+      {
+        "title": "Pinterest public inspiration — Tang It",
+        "url": "https://www.pinterest.com/PinterestPredicts/tang-it-sour-recipes/",
+        "status": "inaccessible in retrieval environment"
+      },
+      {
+        "title": "Pinterest public inspiration — Plaidstruck Nails",
+        "url": "https://www.pinterest.com/beauty/plaid-nails-are-the-mani-to-try/",
+        "status": "inaccessible in retrieval environment"
+      },
+      {
+        "title": "Pinterest public inspiration — Hotel-like home",
+        "url": "https://www.pinterest.com/PinterestPredicts/finishing-touches-for-a-hotel-like-home/",
+        "status": "inaccessible in retrieval environment"
+      },
+      {
+        "title": "Pinterest public inspiration — Analog Year",
+        "url": "https://www.pinterest.com/PinterestPredicts/your-analog-year-vision-board/",
+        "status": "inaccessible in retrieval environment"
       }
     ]
   },
-  "action_required": "No action is required from Gaurev. Production is published as v2.29.0 with 724 commands; GitHub main, commit-pinned repository files and Drive byte/hash readbacks succeeded. Direct public raw endpoint verification is pending because that endpoint was unavailable in the retrieval environment. Only the local userscript can report the version currently running in the browser.",
+  "action_required": "Publication of the 10 December no-change monitor record is in progress. Production remains v2.29.0; do not treat this prepared record as browser installation.",
   "history": [
+    {
+      "updated_at": "2026-12-10T02:36:23.538Z",
+      "version": "2.29.0",
+      "summary": "Reviewed Pinterest creator guidance and current Royalberry, Plaidstruck, Hotel-like home and Analog Year signals; no duplicate command added; 724 commands passed 24 checks.",
+      "test_state": "passed",
+      "deploy_state": "published"
+    },
     {
       "updated_at": "2026-12-09T03:22:50.841Z",
       "version": "2.29.0",
@@ -621,13 +632,6 @@
       "updated_at": "2026-10-12T03:07:28.561Z",
       "version": "2.21.0",
       "summary": "12 October scan found no material non-duplicate command delta; v2.21.0 remained at 717 commands and passed 18 regression checks.",
-      "test_state": "passed",
-      "deploy_state": "verified"
-    },
-    {
-      "updated_at": "2026-10-11T03:00:56.527Z",
-      "version": "2.21.0",
-      "summary": "11 October scan added /retro-pop-branding as one durable retro-pop mascot and illustration system; 717 commands passed 18 regression checks and repository publication was verified.",
       "test_state": "passed",
       "deploy_state": "verified"
     }
