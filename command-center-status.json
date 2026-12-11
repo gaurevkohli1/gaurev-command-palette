@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-11T03:14:37.399Z",
+  "updated_at": "2026-12-11T03:17:27.240Z",
   "release": {
     "version": "2.30.1",
     "built_at": "2026-12-11T03:14:37.399Z",
@@ -102,11 +102,11 @@
       "scope": "31/31 checks; 754 commands; 43 categories; 40 bundles; SHA-256 35e7b57c0b320f9d5d223b21f169a55e7cd05bee8726f7977a790b7d01522308"
     },
     "deploy": {
-      "state": "prepared",
+      "state": "verified",
       "started_at": "2026-12-11T03:14:37.399Z",
-      "completed_at": null,
-      "detail": "Userscript, regenerated metadata and monitor status are prepared for an atomic main-branch publication with a branch-head conflict guard.",
-      "scope": "v2.30.1 repair release and 11 December 2026 monitor record"
+      "completed_at": "2026-12-11T03:17:27.240Z",
+      "detail": "Published v2.30.1 userscript, regenerated metadata and monitor status together to main in one atomic commit guarded by the expected branch head. Main, commit-pinned and public raw userscript, metadata and prepared status were refetched and matched the released bytes exactly. Drive status and regression report matched local SHA-256 values. Browser installation is not claimed; only the local userscript can report the version running after reload.",
+      "scope": "v2.30.1; 754 commands; 43 categories; 40 bundles; repository and Drive readbacks verified"
     }
   },
   "scan": {
@@ -185,14 +185,14 @@
       }
     ]
   },
-  "action_required": "No action is required while publication completes. After repository publication, only the local userscript can confirm which version is actually running in the browser after reload.",
+  "action_required": "No action is required. Repository and Drive publication are verified. Reload or update the userscript in the browser to receive v2.30.1; only the local userscript can confirm the version actually running there.",
   "history": [
     {
-      "updated_at": "2026-12-11T03:14:37.399Z",
+      "updated_at": "2026-12-11T03:17:27.240Z",
       "version": "2.30.1",
-      "summary": "Reconciled the stale monitor, repaired Product Advertising category navigation, preserved all 754 commands and passed 31 regression checks; no Pinterest-driven command was added.",
+      "summary": "Reconciled the stale monitor, repaired Product Advertising category navigation, preserved all 754 commands and passed 31 regression checks; repository and Drive publication verified; no Pinterest-driven command was added.",
       "test_state": "passed",
-      "deploy_state": "prepared"
+      "deploy_state": "verified"
     },
     {
       "updated_at": "2026-12-10T02:37:42.443Z",
