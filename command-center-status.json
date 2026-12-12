@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-12T02:50:07.919Z",
+  "updated_at": "2026-12-12T02:51:25.929Z",
   "release": {
     "version": "2.30.1",
     "built_at": "2026-12-11T03:14:37.399Z",
@@ -101,11 +101,11 @@
       "scope": "34/34 checks; v2.30.1 unchanged; 754 commands; 43 categories; 40 bundles; SHA-256 35e7b57c0b320f9d5d223b21f169a55e7cd05bee8726f7977a790b7d01522308"
     },
     "deploy": {
-      "state": "prepared",
+      "state": "verified",
       "started_at": "2026-12-12T02:50:07.919Z",
-      "completed_at": null,
-      "detail": "Completed no-change monitor record is prepared for publication to main with a status blob-SHA conflict guard.",
-      "scope": "12 December 2026 monitor record; production remains v2.30.1"
+      "completed_at": "2026-12-12T02:51:25.929Z",
+      "detail": "Published the completed 12 December no-change monitor record to main with a blob-SHA conflict guard. GitHub main, the commit-pinned files and public raw userscript, metadata and prepared status were refetched and matched exactly. Drive status and regression-report SHA-256 values matched the local files. Production v2.30.1 remained byte-identical. Browser installation is not claimed; only the local userscript can report the version running after reload.",
+      "scope": "12 December 2026 monitor record; v2.30.1; 754 commands; 43 categories; 40 bundles"
     }
   },
   "scan": {
@@ -183,14 +183,14 @@
       }
     ]
   },
-  "action_required": "No action is required while the completed monitor record is published and verified. Only the local userscript can confirm the version actually running in the browser.",
+  "action_required": "No action is required. Repository and Drive publication are verified. Production remains v2.30.1; only the local userscript can confirm the version actually running in the browser.",
   "history": [
     {
-      "updated_at": "2026-12-12T02:50:07.919Z",
+      "updated_at": "2026-12-12T02:51:25.929Z",
       "version": "2.30.1",
       "summary": "Reviewed The Great Offline and current Pinterest creator signals; no duplicate command added; all 754 commands passed 34 checks.",
       "test_state": "passed",
-      "deploy_state": "prepared"
+      "deploy_state": "verified"
     },
     {
       "updated_at": "2026-12-11T03:17:27.240Z",
