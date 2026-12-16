@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-15T02:49:39.000Z",
+  "updated_at": "2026-12-16T03:05:17.000Z",
   "release": {
     "version": "2.30.1",
     "built_at": "2026-12-11T03:14:37.399Z",
@@ -14,22 +14,23 @@
     "scan": {
       "state": "passed",
       "status": "passed",
-      "started_at": "2026-12-15T02:35:00.000Z",
-      "completed_at": "2026-12-15T02:47:25.000Z",
-      "pinterest_status": "Pinterest's official Pinterest Predicts 2027 Newsroom release, business investment and campaign-results pages, creator implementation guide, current Trends to try page and linked public inspiration were checked on 15 December 2026. No newer official trend release or materially new transferable production grammar was found after the 8 December report. Pinterest continues to emphasize self-directed individuality, URL-to-IRL behavior, audience-fit selection, durable planning runway, multi-format translation, clear next actions and measurable results. The current creator page still features Royalberry fashion, Plaidstruck nails, hotel-like home and Analog Year. Four linked public Pinterest boards remained inaccessible, so no unsupported board-level visual claims were made.",
-      "chatgpt_status": "Production v2.30.1 was read from GitHub main and Drive before evaluation. It contains 754 commands, 43 ordered categories and 40 bundles, with matching userscript and metadata versions and release SHA-256. The current guidance is already covered by /trend-to-brand for audience-fit cross-category translation, /content-lifecycle-system for platform-native multi-format assets and refresh decisions, /intent-to-action for a clear next step, /catalog-creative-system for shoppable product truth, and /irl-activation-system for real-world activations. Current Royalberry, Plaidstruck, hotel-like home and Analog Year signals remain covered by existing color, pattern, spatial and analog editorial systems. No command or script change was warranted. All 34 regression checks passed.",
+      "started_at": "2026-12-16T03:00:00.000Z",
+      "completed_at": "2026-12-16T03:05:17.000Z",
+      "pinterest_status": "Pinterest's official Pinterest Predicts 2027 Newsroom release, full 21-trend business report, methodology page, campaign-results guide, creator implementation guide, current Trends to try page and linked public inspiration were checked on 16 December 2026. No newer official trend release or materially new transferable production grammar was found after the 8 December report. The full report reinforces cross-category visual-world translation, self-directed individuality, URL-to-IRL behavior and human intent; its Apprenticetrips section also references an on-platform TUI collaboration that turns skills-led travel intent into campaign creative. The current creator page still features Royalberry fashion, Plaidstruck nails, hotel-like home and Analog Year. Four linked public Pinterest boards remained inaccessible, so no unsupported board-level visual claims were made.",
+      "chatgpt_status": "Production v2.30.1 was read from GitHub main and Drive before evaluation. It contains 754 commands, 43 ordered categories and 40 bundles, with matching userscript and metadata versions and release SHA-256. Cross-category trend worlds and partner campaigns are already covered by /trend-to-brand; platform-native refreshes and multi-format creative by /content-lifecycle-system; clear next steps by /intent-to-action; shoppable product truth by /catalog-creative-system; and physical activations by /irl-activation-system. Current Royalberry, Plaidstruck, hotel-like home and Analog Year signals remain covered by existing color, pattern, spatial and analog editorial systems. No command or script change was warranted. All 34 regression checks passed.",
       "trends": [
-        "Pinterest Predicts 2027 continues to center self-directed individuality, real-life participation and durable skills, routines and communities",
-        "Audience-fit adaptation is more useful than literal replication of a named aesthetic",
-        "Pinterest continues to recommend multi-format campaign translation with a clear next action and measurable outcome",
-        "Creators are encouraged to refresh relevant existing Pins and use rising search terms naturally in titles and descriptions",
+        "Pinterest's full 21-trend report reinforces cross-category visual worlds rather than literal one-category aesthetics",
+        "Self-directed individuality, human intent and URL-to-IRL participation remain the dominant 2027 through-lines",
+        "The Apprenticetrips and TUI collaboration illustrates skills-led travel intent translated into an on-platform creative campaign",
+        "Audience relevance, durable planning runway, a clear next action and measurable outcomes remain the core advertiser guidance",
         "Royalberry fashion, Plaidstruck nails, hotel-like home and Analog Year remain the current creator-page signals",
         "No materially new official Pinterest production grammar was detected after the 8 December 2026 Predicts release"
       ],
       "commands_added": [],
       "commands_updated": [],
       "skipped": [
-        "No named 2027 trend aliases because /trend-to-brand already converts a relevant trend into an audience-fit, cross-category campaign system",
+        "No partnership-campaign alias because /trend-to-brand already converts a relevant trend into an audience-fit, cross-category campaign system with rollout and measurement hypotheses",
+        "No named 2027 trend aliases because the catalogue favors reusable production methods over short-lived aesthetic labels",
         "No Pinterest SEO alias because /content-lifecycle-system already handles refresh decisions, platform-native titles, descriptions, hooks, formats, CTAs and destinations",
         "No actionable-trend alias because /intent-to-action already converts discovery into a proportionate next step without inventing performance",
         "No shoppable-trend alias because /catalog-creative-system already protects SKU truth, landing-page parity, creative variation and testing logic",
@@ -40,17 +41,22 @@
       "sources": [
         {
           "title": "Pinterest Newsroom — Pinterest Predicts 2027",
-          "url": "https://newsroom.pinterest.com/news/pinterest-predicts-2027/",
+          "url": "https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-2027/",
           "status": "accessed"
         },
         {
-          "title": "Pinterest Business — Trends people live, not just like",
-          "url": "https://business.pinterest.com/en-in/blog/pinterest-predicts-2027-trends-people-live-not-just-like/",
+          "title": "Pinterest Business — Full Pinterest Predicts 2027 trend report",
+          "url": "https://business.pinterest.com/pinterest-predicts/",
           "status": "accessed"
         },
         {
-          "title": "Pinterest Business — Turn real-life trends into real campaign results",
-          "url": "https://business.pinterest.com/en-ca/pinterest-predicts/for-businesses/",
+          "title": "Pinterest Business — How Pinterest spots what is about to trend",
+          "url": "https://business.pinterest.com/pinterest-predicts/about/",
+          "status": "accessed"
+        },
+        {
+          "title": "Pinterest Business — Turn real-life trends into campaign results",
+          "url": "https://business.pinterest.com/en-in/pinterest-predicts/for-businesses/",
           "status": "accessed"
         },
         {
@@ -94,38 +100,39 @@
     },
     "test": {
       "state": "passed",
-      "started_at": "2026-12-15T02:47:25.000Z",
-      "completed_at": "2026-12-15T02:47:25.000Z",
+      "started_at": "2026-12-16T03:05:17.000Z",
+      "completed_at": "2026-12-16T03:05:17.000Z",
       "detail": "All 34 regression checks passed: syntax, dual version sync, exact metadata parity, catalogue and trend-command counts, category ordering, unique names, bundle resolution, current trend coverage, product-fidelity guards, favorites and pinned bundles, runtime monitor and updater anchors, status schema, mirrored scan, history ordering and release SHA-256 parity.",
       "scope": "34/34 checks; v2.30.1 unchanged; 754 commands; 43 categories; 40 bundles; SHA-256 35e7b57c0b320f9d5d223b21f169a55e7cd05bee8726f7977a790b7d01522308"
     },
     "deploy": {
-      "state": "verified",
-      "started_at": "2026-12-15T02:47:25.000Z",
-      "completed_at": "2026-12-15T02:49:39.000Z",
-      "detail": "Published the completed 15 December no-change monitor record to main with a blob-SHA conflict guard. GitHub main, the commit-pinned file and public raw userscript, metadata and prepared status were refetched and matched the production sources exactly. Drive status and regression report matched the local bytes exactly. Production v2.30.1 remained byte-identical. Browser installation is not claimed; only the local userscript can report the version running after reload.",
-      "scope": "15 December 2026 monitor record; v2.30.1; 754 commands; 43 categories; 40 bundles"
+      "state": "prepared",
+      "started_at": "2026-12-16T03:05:17.000Z",
+      "completed_at": null,
+      "detail": "Prepared the completed 16 December no-change monitor record for conflict-guarded publication to GitHub main and the Drive mirrors. Verification will be recorded only after main, commit-pinned, public raw and Drive bytes are refetched and compared.",
+      "scope": "16 December 2026 monitor record; v2.30.1; 754 commands; 43 categories; 40 bundles"
     }
   },
   "scan": {
     "state": "passed",
     "status": "passed",
-    "started_at": "2026-12-15T02:35:00.000Z",
-    "completed_at": "2026-12-15T02:47:25.000Z",
-    "pinterest_status": "Pinterest's official Pinterest Predicts 2027 Newsroom release, business investment and campaign-results pages, creator implementation guide, current Trends to try page and linked public inspiration were checked on 15 December 2026. No newer official trend release or materially new transferable production grammar was found after the 8 December report. Pinterest continues to emphasize self-directed individuality, URL-to-IRL behavior, audience-fit selection, durable planning runway, multi-format translation, clear next actions and measurable results. The current creator page still features Royalberry fashion, Plaidstruck nails, hotel-like home and Analog Year. Four linked public Pinterest boards remained inaccessible, so no unsupported board-level visual claims were made.",
-    "chatgpt_status": "Production v2.30.1 was read from GitHub main and Drive before evaluation. It contains 754 commands, 43 ordered categories and 40 bundles, with matching userscript and metadata versions and release SHA-256. The current guidance is already covered by /trend-to-brand for audience-fit cross-category translation, /content-lifecycle-system for platform-native multi-format assets and refresh decisions, /intent-to-action for a clear next step, /catalog-creative-system for shoppable product truth, and /irl-activation-system for real-world activations. Current Royalberry, Plaidstruck, hotel-like home and Analog Year signals remain covered by existing color, pattern, spatial and analog editorial systems. No command or script change was warranted. All 34 regression checks passed.",
+    "started_at": "2026-12-16T03:00:00.000Z",
+    "completed_at": "2026-12-16T03:05:17.000Z",
+    "pinterest_status": "Pinterest's official Pinterest Predicts 2027 Newsroom release, full 21-trend business report, methodology page, campaign-results guide, creator implementation guide, current Trends to try page and linked public inspiration were checked on 16 December 2026. No newer official trend release or materially new transferable production grammar was found after the 8 December report. The full report reinforces cross-category visual-world translation, self-directed individuality, URL-to-IRL behavior and human intent; its Apprenticetrips section also references an on-platform TUI collaboration that turns skills-led travel intent into campaign creative. The current creator page still features Royalberry fashion, Plaidstruck nails, hotel-like home and Analog Year. Four linked public Pinterest boards remained inaccessible, so no unsupported board-level visual claims were made.",
+    "chatgpt_status": "Production v2.30.1 was read from GitHub main and Drive before evaluation. It contains 754 commands, 43 ordered categories and 40 bundles, with matching userscript and metadata versions and release SHA-256. Cross-category trend worlds and partner campaigns are already covered by /trend-to-brand; platform-native refreshes and multi-format creative by /content-lifecycle-system; clear next steps by /intent-to-action; shoppable product truth by /catalog-creative-system; and physical activations by /irl-activation-system. Current Royalberry, Plaidstruck, hotel-like home and Analog Year signals remain covered by existing color, pattern, spatial and analog editorial systems. No command or script change was warranted. All 34 regression checks passed.",
     "trends": [
-      "Pinterest Predicts 2027 continues to center self-directed individuality, real-life participation and durable skills, routines and communities",
-      "Audience-fit adaptation is more useful than literal replication of a named aesthetic",
-      "Pinterest continues to recommend multi-format campaign translation with a clear next action and measurable outcome",
-      "Creators are encouraged to refresh relevant existing Pins and use rising search terms naturally in titles and descriptions",
+      "Pinterest's full 21-trend report reinforces cross-category visual worlds rather than literal one-category aesthetics",
+      "Self-directed individuality, human intent and URL-to-IRL participation remain the dominant 2027 through-lines",
+      "The Apprenticetrips and TUI collaboration illustrates skills-led travel intent translated into an on-platform creative campaign",
+      "Audience relevance, durable planning runway, a clear next action and measurable outcomes remain the core advertiser guidance",
       "Royalberry fashion, Plaidstruck nails, hotel-like home and Analog Year remain the current creator-page signals",
       "No materially new official Pinterest production grammar was detected after the 8 December 2026 Predicts release"
     ],
     "commands_added": [],
     "commands_updated": [],
     "skipped": [
-      "No named 2027 trend aliases because /trend-to-brand already converts a relevant trend into an audience-fit, cross-category campaign system",
+      "No partnership-campaign alias because /trend-to-brand already converts a relevant trend into an audience-fit, cross-category campaign system with rollout and measurement hypotheses",
+      "No named 2027 trend aliases because the catalogue favors reusable production methods over short-lived aesthetic labels",
       "No Pinterest SEO alias because /content-lifecycle-system already handles refresh decisions, platform-native titles, descriptions, hooks, formats, CTAs and destinations",
       "No actionable-trend alias because /intent-to-action already converts discovery into a proportionate next step without inventing performance",
       "No shoppable-trend alias because /catalog-creative-system already protects SKU truth, landing-page parity, creative variation and testing logic",
@@ -136,17 +143,22 @@
     "sources": [
       {
         "title": "Pinterest Newsroom — Pinterest Predicts 2027",
-        "url": "https://newsroom.pinterest.com/news/pinterest-predicts-2027/",
+        "url": "https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-2027/",
         "status": "accessed"
       },
       {
-        "title": "Pinterest Business — Trends people live, not just like",
-        "url": "https://business.pinterest.com/en-in/blog/pinterest-predicts-2027-trends-people-live-not-just-like/",
+        "title": "Pinterest Business — Full Pinterest Predicts 2027 trend report",
+        "url": "https://business.pinterest.com/pinterest-predicts/",
         "status": "accessed"
       },
       {
-        "title": "Pinterest Business — Turn real-life trends into real campaign results",
-        "url": "https://business.pinterest.com/en-ca/pinterest-predicts/for-businesses/",
+        "title": "Pinterest Business — How Pinterest spots what is about to trend",
+        "url": "https://business.pinterest.com/pinterest-predicts/about/",
+        "status": "accessed"
+      },
+      {
+        "title": "Pinterest Business — Turn real-life trends into campaign results",
+        "url": "https://business.pinterest.com/en-in/pinterest-predicts/for-businesses/",
         "status": "accessed"
       },
       {
@@ -181,8 +193,15 @@
       }
     ]
   },
-  "action_required": "No action is required. Repository and Drive publication are verified. Production remains v2.30.1; only the local userscript can confirm the version actually running in the browser.",
+  "action_required": "No action is currently required. Publication verification is in progress; browser installation is not claimed because only the local userscript can report the version running after reload.",
   "history": [
+    {
+      "updated_at": "2026-12-16T03:05:17.000Z",
+      "version": "2.30.1",
+      "summary": "Reviewed the full Pinterest Predicts trend worlds, partner-campaign evidence and current creator signals; no duplicate command added; all 754 commands passed 34 checks.",
+      "test_state": "passed",
+      "deploy_state": "prepared"
+    },
     {
       "updated_at": "2026-12-15T02:49:39.000Z",
       "version": "2.30.1",
@@ -593,13 +612,6 @@
       "updated_at": "2026-10-18T03:22:57.026Z",
       "version": "2.23.0",
       "summary": "18 October scan found no material non-duplicate command delta; v2.23.0 remained at 718 commands and passed 18 regression checks.",
-      "test_state": "passed",
-      "deploy_state": "verified"
-    },
-    {
-      "updated_at": "2026-10-17T02:46:47.231Z",
-      "version": "2.23.0",
-      "summary": "17 October scan expanded /trend-to-brand with Pinterest’s full brand-fit, cross-category and shoppable activation workflow; 718 commands passed 18 regression checks.",
       "test_state": "passed",
       "deploy_state": "verified"
     }
