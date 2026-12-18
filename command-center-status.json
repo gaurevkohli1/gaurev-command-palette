@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-18T02:56:42.000Z",
+  "updated_at": "2026-12-18T02:58:50.000Z",
   "release": {
     "version": "2.30.2",
     "built_at": "2026-12-18T02:56:42.000Z",
@@ -108,11 +108,11 @@
       "scope": "34/34 checks; v2.30.2; 754 commands; 43 categories; 40 bundles; SHA-256 9653f8194c8be591c68b29e21a2d7d4f4a0acfa6d67a93b5999c58da2360d1d7"
     },
     "deploy": {
-      "state": "prepared",
+      "state": "verified",
       "started_at": "2026-12-18T02:56:42.000Z",
-      "completed_at": null,
-      "detail": "Prepared the v2.30.2 userscript, matching metadata, completed 18 December monitor record and regression report for conflict-guarded publication. Verification will be recorded only after main, commit-pinned, public raw and Drive bytes are refetched and compared.",
-      "scope": "v2.30.2 release; userscript, metadata, status and regression report"
+      "completed_at": "2026-12-18T02:58:50.000Z",
+      "detail": "Published v2.30.2 in dependency order with blob-SHA conflict guards: userscript, matching metadata, then monitor status. GitHub main, the release commit and public raw userscript, metadata and prepared status were refetched and matched the intended bytes exactly. Drive status and the v2.30.2 regression report also matched exactly. Browser installation is not claimed; only the local userscript can report the version running after reload.",
+      "scope": "v2.30.2 release; 754 commands; 43 categories; 40 bundles; /irl-activation-system updated"
     }
   },
   "scan": {
@@ -197,14 +197,14 @@
       }
     ]
   },
-  "action_required": "No action is currently required. Publication verification is in progress; browser installation is not claimed because only the local userscript can report the version running after reload.",
+  "action_required": "No action is required. Repository and Drive publication are verified for v2.30.2. Only the local userscript can confirm the version actually running in the browser after reload.",
   "history": [
     {
-      "updated_at": "2026-12-18T02:56:42.000Z",
+      "updated_at": "2026-12-18T02:58:50.000Z",
       "version": "2.30.2",
       "summary": "Updated /irl-activation-system with a production-ready participation-to-artifact loop; all 754 commands passed 34 checks.",
       "test_state": "passed",
-      "deploy_state": "prepared"
+      "deploy_state": "verified"
     },
     {
       "updated_at": "2026-12-17T02:50:11.000Z",
