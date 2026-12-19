@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-19T02:47:00.000Z",
+  "updated_at": "2026-12-19T02:49:00.000Z",
   "release": {
     "version": "2.30.2",
     "built_at": "2026-12-18T02:56:42.000Z",
@@ -81,11 +81,11 @@
       "scope": "34/34 checks; v2.30.2; 754 commands; 43 categories; 40 bundles; SHA-256 9653f8194c8be591c68b29e21a2d7d4f4a0acfa6d67a93b5999c58da2360d1d7"
     },
     "deploy": {
-      "state": "prepared",
+      "state": "verified",
       "started_at": "2026-12-19T02:47:00.000Z",
-      "completed_at": null,
-      "detail": "Prepared the 19 December monitor record and regression report for guarded publication to GitHub main and Drive. Userscript and metadata remain unchanged.",
-      "scope": "Status-only publication; v2.30.2 retained"
+      "completed_at": "2026-12-19T02:49:00.000Z",
+      "detail": "Published the 19 December no-change monitor record to GitHub main with a blob-SHA conflict guard and mirrored the status plus regression report to Drive. GitHub main, the prepared commit and public raw status matched the intended prepared bytes; public raw userscript and metadata were refetched at v2.30.2. Drive status and regression report matched exactly. Browser installation is not claimed; only the local userscript can report the version running after reload.",
+      "scope": "Status-only publication verified; v2.30.2 retained; 754 commands; 43 categories; 40 bundles"
     }
   },
   "scan": {
@@ -143,14 +143,14 @@
       }
     ]
   },
-  "action_required": "Publication verification is in progress. No browser installation is claimed; only the local userscript can confirm the version actually running after reload.",
+  "action_required": "No action is required. Repository and Drive publication are verified for the 19 December monitor record. Only the local userscript can confirm the version actually running in the browser after reload.",
   "history": [
     {
-      "updated_at": "2026-12-19T02:47:00.000Z",
+      "updated_at": "2026-12-19T02:49:00.000Z",
       "version": "2.30.2",
-      "summary": "No catalogue change: fresh Pinterest review found no new reusable method beyond v2.30.2; all 754 commands passed 34 checks.",
+      "summary": "No catalogue change: fresh Pinterest review found no new reusable method beyond v2.30.2; all 754 commands passed 34 checks and the monitor record was verified.",
       "test_state": "passed",
-      "deploy_state": "prepared"
+      "deploy_state": "verified"
     },
     {
       "updated_at": "2026-12-18T02:58:50.000Z",
