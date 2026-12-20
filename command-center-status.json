@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-20T03:31:35.000Z",
+  "updated_at": "2026-12-20T03:36:07.000Z",
   "release": {
     "version": "2.30.3",
     "built_at": "2026-12-20T03:31:35.000Z",
@@ -89,10 +89,10 @@
       "scope": "36/36 checks; v2.30.3; 754 commands; 43 categories; 40 bundles; SHA-256 81e976a286f612e73e6acd662c6c555259f288ca1b18d025b90017a4b3932d46"
     },
     "deploy": {
-      "state": "prepared",
+      "state": "verified",
       "started_at": "2026-12-20T03:31:35.000Z",
-      "completed_at": null,
-      "detail": "Prepared v2.30.3 userscript, matching metadata, 20 December monitor record and regression report for guarded publication to GitHub main and Drive.",
+      "completed_at": "2026-12-20T03:36:07.000Z",
+      "detail": "Published v2.30.3 userscript, matching metadata and monitor record to GitHub main with blob-SHA conflict guards, and mirrored the monitor record plus regression report to Drive. GitHub release-commit files, public raw userscript/metadata/prepared-status files and Drive bytes were refetched and matched. Browser installation is not claimed; only the local userscript can observe the version actually running after reload.",
       "scope": "v2.30.3 release; 754 commands; 43 categories; 40 bundles; /content-lifecycle-system updated"
     }
   },
@@ -159,14 +159,14 @@
       }
     ]
   },
-  "action_required": "Publication verification is in progress. No browser installation is claimed; only the local userscript can confirm the version actually running after reload.",
+  "action_required": "No action required for repository or monitor publication. Reload the userscript in the browser to let the local monitor observe the installed version; repository verification does not prove the browser has reloaded v2.30.3.",
   "history": [
     {
-      "updated_at": "2026-12-20T03:31:35.000Z",
+      "updated_at": "2026-12-20T03:36:07.000Z",
       "version": "2.30.3",
       "summary": "Updated /content-lifecycle-system with intent-led calendar planning, localization and freshness guards; all 754 commands passed 36 checks.",
       "test_state": "passed",
-      "deploy_state": "prepared"
+      "deploy_state": "verified"
     },
     {
       "updated_at": "2026-12-19T02:49:00.000Z",
