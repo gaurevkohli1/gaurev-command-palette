@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Gaurev Command Palette for ChatGPT
 // @namespace    https://chatgpt.com/gaurev-command-palette
-// @version      2.30.2
+// @version      2.30.3
 // @description  Creative Command OS with live System Monitor, verified release checks, direct update installation and universal Projects.
 // @author       Gaurev
 // @match        https://chatgpt.com/*
@@ -21,3 +21,4 @@
 // @updateURL    https://raw.githubusercontent.com/gaurevkohli1/gaurev-command-palette/main/gaurev-command-palette.user.js
 // @homepageURL  https://github.com/gaurevkohli1/gaurev-command-palette
 // ==/UserScript==
+
