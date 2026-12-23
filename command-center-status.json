@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-23T03:26:30.000Z",
+  "updated_at": "2026-12-23T03:28:30.000Z",
   "release": {
     "version": "2.30.3",
     "built_at": "2026-12-20T03:31:35.000Z",
@@ -85,11 +85,11 @@
       "scope": "36/36 checks; v2.30.3; 754 commands; 43 categories; 40 bundles; SHA-256 81e976a286f612e73e6acd662c6c555259f288ca1b18d025b90017a4b3932d46"
     },
     "deploy": {
-      "state": "prepared",
+      "state": "verified",
       "started_at": "2026-12-23T03:26:30.000Z",
-      "completed_at": null,
-      "detail": "Prepared the 23 December monitor record and regression report. GitHub and Drive writes have not yet been performed.",
-      "scope": "status-only publication prepared; v2.30.3 unchanged; 754 commands; 43 categories; 40 bundles"
+      "completed_at": "2026-12-23T03:28:30.000Z",
+      "detail": "Published the 23 December monitor record to GitHub main with a blob-SHA conflict guard and mirrored it plus the regression report to Drive. The pinned public raw monitor, GitHub blob and Drive bytes were refetched and matched. Userscript and metadata remain the verified v2.30.3 release; browser installation is not claimed.",
+      "scope": "status-only publication; v2.30.3 unchanged; 754 commands; 43 categories; 40 bundles"
     }
   },
   "scan": {
@@ -151,14 +151,14 @@
       }
     ]
   },
-  "action_required": "Publication is in progress. No browser-installation claim is made; only the local userscript can observe its installed version after reload.",
+  "action_required": "No action required for repository or monitor publication. The userscript remains v2.30.3; only the local browser userscript can observe its installed version after reload.",
   "history": [
     {
-      "updated_at": "2026-12-23T03:26:30.000Z",
+      "updated_at": "2026-12-23T03:28:30.000Z",
       "version": "2.30.3",
       "summary": "23 December trend scan: no catalogue change; current Pinterest signals are already covered by durable v2.30.3 systems.",
       "test_state": "passed",
-      "deploy_state": "prepared"
+      "deploy_state": "verified"
     },
     {
       "updated_at": "2026-12-22T03:17:54.000Z",
