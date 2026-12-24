@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-24T03:07:00Z",
+  "updated_at": "2026-12-24T03:07:49Z",
   "release": {
     "version": "2.30.3",
     "built_at": "2026-12-20T03:31:35.000Z",
@@ -84,10 +84,10 @@
       "scope": "Production v2.30.3; 754 commands, 43 categories, 40 bundles; no browser runtime test"
     },
     "deploy": {
-      "state": "prepared",
+      "state": "verified",
       "started_at": "2026-12-24T03:07:11Z",
-      "completed_at": null,
-      "detail": "Status-only update prepared; no publication or browser installation claimed.",
+      "completed_at": "2026-12-24T03:07:49Z",
+      "detail": "Published with a GitHub blob-SHA guard. Refetched the public raw status, unchanged userscript and metadata, and matched the Drive status mirror. Browser installation was not checked.",
       "scope": "command-center-status.json; release unchanged"
     }
   },
@@ -149,14 +149,14 @@
       }
     ]
   },
-  "action_required": "No user action needed at this stage.",
+  "action_required": "None. Browser-installed version is observed by the local userscript after reload.",
   "history": [
     {
-      "updated_at": "2026-12-24T03:07:00Z",
+      "updated_at": "2026-12-24T03:07:49Z",
       "version": "2.30.3",
       "summary": "December 24 Pinterest scan: no material catalogue change.",
       "test_state": "passed",
-      "deploy_state": "prepared"
+      "deploy_state": "verified"
     },
     {
       "updated_at": "2026-12-23T03:28:30.000Z",
