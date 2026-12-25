@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-24T03:07:49Z",
+  "updated_at": "2026-12-25T02:51:27Z",
   "release": {
     "version": "2.30.3",
     "built_at": "2026-12-20T03:31:35.000Z",
@@ -14,58 +14,47 @@
     "scan": {
       "state": "passed",
       "status": "passed",
-      "started_at": "2026-12-24T03:05:58Z",
-      "completed_at": "2026-12-24T03:06:37Z",
-      "pinterest_status": "Official reporting and creator guidance reviewed on December 24. No newer official trend feature was found after the December 17 US Great Offline feature. The 2026 calendar confirms holiday and year-end creative directions; the 2027 calendar was used as forward planning only, not as live 2026 trend data. Linked boards were attempted but did not load.",
-      "chatgpt_status": "Read the production userscript, metadata, status and workflow on main and checked the Drive status mirror. Compared creative methods with the current catalogue. Version before and after: 2.30.3. No material non-duplicate change.",
+      "started_at": "2026-12-25T02:50:33Z",
+      "completed_at": "2026-12-25T02:50:59Z",
+      "pinterest_status": "Official Pinterest reporting, the 2026 December planner, creator guidance and public editorial inspiration were reviewed. No newer official design trend report surfaced after the December 17 Great Offline feature. The linked Royalberry board did not load; no claims about its Pins were made.",
+      "chatgpt_status": "Reviewed the live userscript and checked the Drive mirror against GitHub. Existing commands cover the underlying methods, so no command was added or changed. Version before and after: 2.30.3.",
       "trends": [
-        "December 2026 planning: festive hosting and year-end recap creative",
-        "Creator signals: Royalberry red and purple, plaid and gingham, personalized hotel-style details and analog keepsakes",
-        "2027 forecast: physical-media curation and hands-on participation, not a current-volume measurement"
+        "December 2026: festive styling and year-end recap planning",
+        "Creator editorial themes: red and purple, plaid and gingham, personalized hospitality details and analogue keepsakes",
+        "Public inspiration: simple visual tracking, periodically revisited records and year-in-review storytelling; editorial guidance, not measured search growth"
       ],
       "commands_added": [],
       "commands_updated": [],
       "skipped": [
-        "Seasonal hosting and year-end recap aliases: /content-lifecycle-system and /trend-to-brand already cover dated themes, brand adaptation and format-specific assets.",
-        "Royalberry and plaid presets: /emotional-palette, /surface-pattern-system and /beauty-trend-system cover color roles, repeat logic, scale and legibility.",
-        "Personalized interiors and physical-media styling: /spatial-restyle-system, /analog-keepsake and /zine-editorial-system cover staging, tactile production and editorial sequencing.",
-        "IRL capture, storyboard, UGC and product-ad variants: /irl-activation-system already links participation with shot ownership and channel deliverables; /catalog-creative-system covers product variants and fidelity."
+        "A year-in-review capture and recap command would duplicate /content-lifecycle-system for asset capture and reuse, /analog-keepsake for ephemera and /zine-editorial-system for visual sequencing and typography.",
+        "Seasonal palette and pattern presets are inputs for /emotional-palette and /surface-pattern-system, not distinct design methods.",
+        "Hospitality staging and participation-led campaign formats are covered by /spatial-restyle-system, /trend-to-brand and /irl-activation-system, including image briefs, storyboard, UGC and product-ad output."
       ],
       "sources": [
         {
           "title": "Pinterest Newsroom: Inside The Great Offline",
           "url": "https://newsroom.pinterest.com/news/pinterest-predicts-2027-us/",
-          "status": "indexed article content reviewed; December 17, 2026"
-        },
-        {
-          "title": "Pinterest Newsroom: Pinterest Predicts 2027",
-          "url": "https://newsroom.pinterest.com/news/pinterest-predicts-2027/",
-          "status": "opened; December 8, 2026 forecast"
+          "status": "indexed article reviewed; direct open redirected to regional newsroom"
         },
         {
           "title": "Pinterest Create: Trends to try",
-          "url": "https://create.pinterest.com/creators/trends/",
-          "status": "opened; current creator editorial themes reviewed"
+          "url": "https://create.pinterest.com/en-gb/creators/trends/",
+          "status": "opened; creator editorial themes reviewed"
         },
         {
           "title": "Pinterest Create: 2026 content calendar",
-          "url": "https://create.pinterest.com/resources/content-calendar-2026/",
+          "url": "https://create.pinterest.com/en-gb/resources/content-calendar-2026/",
           "status": "opened; December planner labels reviewed"
         },
         {
-          "title": "Pinterest Create: 2027 content calendar",
-          "url": "https://create.pinterest.com/resources/content-calendar-2027/",
-          "status": "indexed calendar reviewed as future planning guidance"
+          "title": "Pinterest Guide: Year Long Project Ideas",
+          "url": "https://guide.pinterest.com/diy-and-crafts/year-long-project-ideas/",
+          "status": "opened; public editorial inspiration, not trend telemetry"
         },
         {
-          "title": "Pinterest: Royalberry fashion inspiration",
+          "title": "Pinterest: Royalberry fashion board",
           "url": "https://www.pinterest.com/PinterestPredicts/the-royalberry-fashion-edit/",
-          "status": "linked by Pinterest Create; direct retrieval unavailable"
-        },
-        {
-          "title": "Pinterest: Plaid nail inspiration",
-          "url": "https://www.pinterest.com/beauty/plaid-nails-are-the-mani-to-try/",
-          "status": "linked by Pinterest Create; direct retrieval unavailable"
+          "status": "direct retrieval unavailable"
         }
       ]
     },
@@ -73,84 +62,80 @@
       "state": "skipped",
       "started_at": null,
       "completed_at": null,
-      "detail": "No material catalogue gap; no build performed.",
-      "scope": "No source, settings, metadata or version change"
+      "detail": "No material gap; no build performed.",
+      "scope": "Catalogue, userscript and metadata unchanged"
     },
     "test": {
       "state": "passed",
-      "started_at": "2026-12-24T03:06:37Z",
-      "completed_at": "2026-12-24T03:06:37Z",
-      "detail": "36 static checks passed, including syntax, version and metadata parity, catalogue uniqueness, category and bundle resolution, default favorites and pins, trend and fidelity guards, monitor schema and release SHA-256.",
-      "scope": "Production v2.30.3; 754 commands, 43 categories, 40 bundles; no browser runtime test"
+      "started_at": "2026-12-25T02:50:59Z",
+      "completed_at": "2026-12-25T02:51:05Z",
+      "detail": "36/36 static regression checks passed; syntax, versions, metadata parity, catalogue and bundle integrity, monitor schema and release SHA-256.",
+      "scope": "v2.30.3; 754 commands, 43 categories, 40 bundles; no browser runtime test"
     },
     "deploy": {
-      "state": "verified",
-      "started_at": "2026-12-24T03:07:11Z",
-      "completed_at": "2026-12-24T03:07:49Z",
-      "detail": "Published with a GitHub blob-SHA guard. Refetched the public raw status, unchanged userscript and metadata, and matched the Drive status mirror. Browser installation was not checked.",
-      "scope": "command-center-status.json; release unchanged"
+      "state": "prepared",
+      "started_at": "2026-12-25T02:51:27Z",
+      "completed_at": null,
+      "detail": "Status-only record prepared for guarded publication.",
+      "scope": "Monitor status only; release unchanged"
     }
   },
   "scan": {
     "state": "passed",
     "status": "passed",
-    "started_at": "2026-12-24T03:05:58Z",
-    "completed_at": "2026-12-24T03:06:37Z",
-    "pinterest_status": "Official reporting and creator guidance reviewed on December 24. No newer official trend feature was found after the December 17 US Great Offline feature. The 2026 calendar confirms holiday and year-end creative directions; the 2027 calendar was used as forward planning only, not as live 2026 trend data. Linked boards were attempted but did not load.",
-    "chatgpt_status": "Read the production userscript, metadata, status and workflow on main and checked the Drive status mirror. Compared creative methods with the current catalogue. Version before and after: 2.30.3. No material non-duplicate change.",
+    "started_at": "2026-12-25T02:50:33Z",
+    "completed_at": "2026-12-25T02:50:59Z",
+    "pinterest_status": "Official Pinterest reporting, the 2026 December planner, creator guidance and public editorial inspiration were reviewed. No newer official design trend report surfaced after the December 17 Great Offline feature. The linked Royalberry board did not load; no claims about its Pins were made.",
+    "chatgpt_status": "Reviewed the live userscript and checked the Drive mirror against GitHub. Existing commands cover the underlying methods, so no command was added or changed. Version before and after: 2.30.3.",
     "trends": [
-      "December 2026 planning: festive hosting and year-end recap creative",
-      "Creator signals: Royalberry red and purple, plaid and gingham, personalized hotel-style details and analog keepsakes",
-      "2027 forecast: physical-media curation and hands-on participation, not a current-volume measurement"
+      "December 2026: festive styling and year-end recap planning",
+      "Creator editorial themes: red and purple, plaid and gingham, personalized hospitality details and analogue keepsakes",
+      "Public inspiration: simple visual tracking, periodically revisited records and year-in-review storytelling; editorial guidance, not measured search growth"
     ],
     "commands_added": [],
     "commands_updated": [],
     "skipped": [
-      "Seasonal hosting and year-end recap aliases: /content-lifecycle-system and /trend-to-brand already cover dated themes, brand adaptation and format-specific assets.",
-      "Royalberry and plaid presets: /emotional-palette, /surface-pattern-system and /beauty-trend-system cover color roles, repeat logic, scale and legibility.",
-      "Personalized interiors and physical-media styling: /spatial-restyle-system, /analog-keepsake and /zine-editorial-system cover staging, tactile production and editorial sequencing.",
-      "IRL capture, storyboard, UGC and product-ad variants: /irl-activation-system already links participation with shot ownership and channel deliverables; /catalog-creative-system covers product variants and fidelity."
+      "A year-in-review capture and recap command would duplicate /content-lifecycle-system for asset capture and reuse, /analog-keepsake for ephemera and /zine-editorial-system for visual sequencing and typography.",
+      "Seasonal palette and pattern presets are inputs for /emotional-palette and /surface-pattern-system, not distinct design methods.",
+      "Hospitality staging and participation-led campaign formats are covered by /spatial-restyle-system, /trend-to-brand and /irl-activation-system, including image briefs, storyboard, UGC and product-ad output."
     ],
     "sources": [
       {
         "title": "Pinterest Newsroom: Inside The Great Offline",
         "url": "https://newsroom.pinterest.com/news/pinterest-predicts-2027-us/",
-        "status": "indexed article content reviewed; December 17, 2026"
-      },
-      {
-        "title": "Pinterest Newsroom: Pinterest Predicts 2027",
-        "url": "https://newsroom.pinterest.com/news/pinterest-predicts-2027/",
-        "status": "opened; December 8, 2026 forecast"
+        "status": "indexed article reviewed; direct open redirected to regional newsroom"
       },
       {
         "title": "Pinterest Create: Trends to try",
-        "url": "https://create.pinterest.com/creators/trends/",
-        "status": "opened; current creator editorial themes reviewed"
+        "url": "https://create.pinterest.com/en-gb/creators/trends/",
+        "status": "opened; creator editorial themes reviewed"
       },
       {
         "title": "Pinterest Create: 2026 content calendar",
-        "url": "https://create.pinterest.com/resources/content-calendar-2026/",
+        "url": "https://create.pinterest.com/en-gb/resources/content-calendar-2026/",
         "status": "opened; December planner labels reviewed"
       },
       {
-        "title": "Pinterest Create: 2027 content calendar",
-        "url": "https://create.pinterest.com/resources/content-calendar-2027/",
-        "status": "indexed calendar reviewed as future planning guidance"
+        "title": "Pinterest Guide: Year Long Project Ideas",
+        "url": "https://guide.pinterest.com/diy-and-crafts/year-long-project-ideas/",
+        "status": "opened; public editorial inspiration, not trend telemetry"
       },
       {
-        "title": "Pinterest: Royalberry fashion inspiration",
+        "title": "Pinterest: Royalberry fashion board",
         "url": "https://www.pinterest.com/PinterestPredicts/the-royalberry-fashion-edit/",
-        "status": "linked by Pinterest Create; direct retrieval unavailable"
-      },
-      {
-        "title": "Pinterest: Plaid nail inspiration",
-        "url": "https://www.pinterest.com/beauty/plaid-nails-are-the-mani-to-try/",
-        "status": "linked by Pinterest Create; direct retrieval unavailable"
+        "status": "direct retrieval unavailable"
       }
     ]
   },
-  "action_required": "None. Browser-installed version is observed by the local userscript after reload.",
+  "action_required": "None at this stage.",
   "history": [
+    {
+      "updated_at": "2026-12-25T02:51:27Z",
+      "version": "2.30.3",
+      "summary": "December 25 Pinterest scan: no material catalogue change.",
+      "test_state": "passed",
+      "deploy_state": "prepared"
+    },
     {
       "updated_at": "2026-12-24T03:07:49Z",
       "version": "2.30.3",
@@ -561,13 +546,6 @@
       "updated_at": "2026-10-27T03:14:38.081Z",
       "version": "2.26.0",
       "summary": "27 October scan found no material non-duplicate command delta; v2.26.0 remained at 721 commands and passed 22 regression checks.",
-      "test_state": "passed",
-      "deploy_state": "verified"
-    },
-    {
-      "updated_at": "2026-10-26T03:14:08.044Z",
-      "version": "2.26.0",
-      "summary": "26 October scan found no material non-duplicate command delta; v2.26.0 remained at 721 commands and passed 22 regression checks.",
       "test_state": "passed",
       "deploy_state": "verified"
     }
