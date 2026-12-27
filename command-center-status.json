@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-26T02:46:10Z",
+  "updated_at": "2026-12-27T03:14:45Z",
   "release": {
     "version": "2.30.3",
     "built_at": "2026-12-20T03:31:35.000Z",
@@ -14,46 +14,52 @@
     "scan": {
       "state": "passed",
       "status": "passed",
-      "started_at": "2026-12-26T02:44:56Z",
-      "completed_at": "2026-12-26T02:45:27Z",
-      "pinterest_status": "Reviewed official trend reporting, creator guidance and the January 2027 planner. The January themes are forward planning, not live search measurements. Linked public inspiration pages were attempted but not retrievable.",
-      "chatgpt_status": "Compared live GitHub production with the matching Drive mirror. No material uncovered workflow; version before and after is 2.30.3.",
+      "started_at": "2026-12-27T03:14:02Z",
+      "completed_at": "2026-12-27T03:14:23Z",
+      "pinterest_status": "Reviewed Pinterest's forecast, business analysis, creator themes and seasonal planning. The year-end planner is editorial guidance, not live search telemetry. Two linked public inspiration boards were attempted but unavailable.",
+      "chatgpt_status": "Compared live v2.30.3 with the matching Drive mirror. No material gap justified changing a command. Version before and after: v2.30.3.",
       "trends": [
-        "December creator editorial: red with purple, checks and plaid, hotel-inspired personalization and analogue keepsakes.",
-        "January 2027 planning: achievable resets, journals and actionable vision boards (28 December–3 January); visual goal-setting (4–10 January)."
+        "Year-end planning: reflection, reset rituals and celebration ideas; card-like collage and vision-board prompts.",
+        "Pinterest Predicts: tactile physical-media curation and real-world participation.",
+        "Creator editorial: red and purple, plaid, hospitality-inspired details and analogue keepsakes."
       ],
       "commands_added": [],
       "commands_updated": [],
       "skipped": [
-        "Vision-board-to-action preset: /taste-discovery-system and /moodboard already organize visual evidence; /intent-to-action and /content-lifecycle-system cover the next action and campaign timing.",
-        "Trend-specific palettes, print patterns and keepsake layouts duplicate /emotional-palette, /surface-pattern-system, /analog-keepsake and /zine-editorial-system.",
-        "New Year social, image and storyboard variants are campaign inputs for /trend-to-brand rather than new production methods."
+        "A year-end reflection collage would reuse /zine-editorial-system for card hierarchy and sequencing, /analog-keepsake for ephemera and /content-lifecycle-system for seasonal timing and reuse.",
+        "Vision-board variants already fit /taste-discovery-system and /intent-to-action; a holiday alias would duplicate them.",
+        "Physical-media and participation briefs already fit /analog-keepsake and /irl-activation-system. Social, image, video, storyboard and product-ad versions are applications of those or /trend-to-brand, not new production methods."
       ],
       "sources": [
         {
           "title": "Pinterest Newsroom: Pinterest Predicts 2027",
           "url": "https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-2027/",
-          "status": "opened; December 8 forecast"
+          "status": "opened; annual forecast reviewed"
+        },
+        {
+          "title": "Pinterest Business: Trends Worth Investing In",
+          "url": "https://business.pinterest.com/blog/pinterest-predicts-2027-trends-people-live-not-just-like/",
+          "status": "opened; business interpretation reviewed"
         },
         {
           "title": "Pinterest Create: Trends to try",
           "url": "https://create.pinterest.com/en-gb/creators/trends/",
-          "status": "opened; editorial themes reviewed"
+          "status": "opened; creator editorial reviewed"
         },
         {
-          "title": "Pinterest Create: 2027 planning calendar",
+          "title": "Pinterest Create: 2027 content calendar",
           "url": "https://create.pinterest.com/en-gb/resources/content-calendar-2027/",
-          "status": "opened; January planning entries reviewed"
+          "status": "opened; 27 December–2 January section treated as planning guidance"
         },
         {
-          "title": "Pinterest: aesthetic organization",
-          "url": "https://www.pinterest.com/homedecor/aesthetic-organization/",
-          "status": "linked public inspiration; direct retrieval unavailable"
+          "title": "Pinterest: tarot card collages",
+          "url": "https://www.pinterest.com/collages/tarot-cards-collages/",
+          "status": "public link attempted; direct retrieval unavailable"
         },
         {
-          "title": "Pinterest: mocktail party",
-          "url": "https://www.pinterest.com/food/throw-a-mocktail-party/",
-          "status": "linked public inspiration; direct retrieval unavailable"
+          "title": "Pinterest Predicts: Hard Copy inspiration",
+          "url": "https://www.pinterest.com/pinterestpredictsuk/hard-copy-is-for-analog-lovers/",
+          "status": "public link attempted; direct retrieval unavailable"
         }
       ]
     },
@@ -61,72 +67,85 @@
       "state": "skipped",
       "started_at": null,
       "completed_at": null,
-      "detail": "No material catalogue gap; no build performed.",
+      "detail": "No material catalogue change.",
       "scope": "Userscript and metadata unchanged"
     },
     "test": {
       "state": "passed",
-      "started_at": "2026-12-26T02:45:31Z",
-      "completed_at": "2026-12-26T02:45:32Z",
-      "detail": "36/36 static checks passed: syntax, metadata and version parity, command and bundle integrity, monitor schema and release SHA-256.",
+      "started_at": "2026-12-27T03:14:23Z",
+      "completed_at": "2026-12-27T03:14:23Z",
+      "detail": "36/36 static checks passed: userscript and metadata parity, command integrity, bundle references, release hash and monitor schema.",
       "scope": "v2.30.3; 754 commands, 43 categories, 40 bundles; no browser runtime test"
     },
     "deploy": {
-      "state": "verified",
-      "started_at": "2026-12-26T02:45:52Z",
-      "completed_at": "2026-12-26T02:46:10Z",
-      "detail": "Guarded publication to main; refetched and matched public raw status, userscript and metadata. Browser installation not checked.",
-      "scope": "GitHub status-only publication; software release unchanged"
+      "state": "prepared",
+      "started_at": "2026-12-27T03:14:45Z",
+      "completed_at": null,
+      "detail": "Status-only record prepared for guarded publication.",
+      "scope": "GitHub monitor status; software release unchanged"
     }
   },
   "scan": {
     "state": "passed",
     "status": "passed",
-    "started_at": "2026-12-26T02:44:56Z",
-    "completed_at": "2026-12-26T02:45:27Z",
-    "pinterest_status": "Reviewed official trend reporting, creator guidance and the January 2027 planner. The January themes are forward planning, not live search measurements. Linked public inspiration pages were attempted but not retrievable.",
-    "chatgpt_status": "Compared live GitHub production with the matching Drive mirror. No material uncovered workflow; version before and after is 2.30.3.",
+    "started_at": "2026-12-27T03:14:02Z",
+    "completed_at": "2026-12-27T03:14:23Z",
+    "pinterest_status": "Reviewed Pinterest's forecast, business analysis, creator themes and seasonal planning. The year-end planner is editorial guidance, not live search telemetry. Two linked public inspiration boards were attempted but unavailable.",
+    "chatgpt_status": "Compared live v2.30.3 with the matching Drive mirror. No material gap justified changing a command. Version before and after: v2.30.3.",
     "trends": [
-      "December creator editorial: red with purple, checks and plaid, hotel-inspired personalization and analogue keepsakes.",
-      "January 2027 planning: achievable resets, journals and actionable vision boards (28 December–3 January); visual goal-setting (4–10 January)."
+      "Year-end planning: reflection, reset rituals and celebration ideas; card-like collage and vision-board prompts.",
+      "Pinterest Predicts: tactile physical-media curation and real-world participation.",
+      "Creator editorial: red and purple, plaid, hospitality-inspired details and analogue keepsakes."
     ],
     "commands_added": [],
     "commands_updated": [],
     "skipped": [
-      "Vision-board-to-action preset: /taste-discovery-system and /moodboard already organize visual evidence; /intent-to-action and /content-lifecycle-system cover the next action and campaign timing.",
-      "Trend-specific palettes, print patterns and keepsake layouts duplicate /emotional-palette, /surface-pattern-system, /analog-keepsake and /zine-editorial-system.",
-      "New Year social, image and storyboard variants are campaign inputs for /trend-to-brand rather than new production methods."
+      "A year-end reflection collage would reuse /zine-editorial-system for card hierarchy and sequencing, /analog-keepsake for ephemera and /content-lifecycle-system for seasonal timing and reuse.",
+      "Vision-board variants already fit /taste-discovery-system and /intent-to-action; a holiday alias would duplicate them.",
+      "Physical-media and participation briefs already fit /analog-keepsake and /irl-activation-system. Social, image, video, storyboard and product-ad versions are applications of those or /trend-to-brand, not new production methods."
     ],
     "sources": [
       {
         "title": "Pinterest Newsroom: Pinterest Predicts 2027",
         "url": "https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-2027/",
-        "status": "opened; December 8 forecast"
+        "status": "opened; annual forecast reviewed"
+      },
+      {
+        "title": "Pinterest Business: Trends Worth Investing In",
+        "url": "https://business.pinterest.com/blog/pinterest-predicts-2027-trends-people-live-not-just-like/",
+        "status": "opened; business interpretation reviewed"
       },
       {
         "title": "Pinterest Create: Trends to try",
         "url": "https://create.pinterest.com/en-gb/creators/trends/",
-        "status": "opened; editorial themes reviewed"
+        "status": "opened; creator editorial reviewed"
       },
       {
-        "title": "Pinterest Create: 2027 planning calendar",
+        "title": "Pinterest Create: 2027 content calendar",
         "url": "https://create.pinterest.com/en-gb/resources/content-calendar-2027/",
-        "status": "opened; January planning entries reviewed"
+        "status": "opened; 27 December–2 January section treated as planning guidance"
       },
       {
-        "title": "Pinterest: aesthetic organization",
-        "url": "https://www.pinterest.com/homedecor/aesthetic-organization/",
-        "status": "linked public inspiration; direct retrieval unavailable"
+        "title": "Pinterest: tarot card collages",
+        "url": "https://www.pinterest.com/collages/tarot-cards-collages/",
+        "status": "public link attempted; direct retrieval unavailable"
       },
       {
-        "title": "Pinterest: mocktail party",
-        "url": "https://www.pinterest.com/food/throw-a-mocktail-party/",
-        "status": "linked public inspiration; direct retrieval unavailable"
+        "title": "Pinterest Predicts: Hard Copy inspiration",
+        "url": "https://www.pinterest.com/pinterestpredictsuk/hard-copy-is-for-analog-lovers/",
+        "status": "public link attempted; direct retrieval unavailable"
       }
     ]
   },
-  "action_required": "None. The installed version can only be observed by the local userscript.",
+  "action_required": "None at this stage.",
   "history": [
+    {
+      "updated_at": "2026-12-27T03:14:45Z",
+      "version": "2.30.3",
+      "summary": "27 December Pinterest scan: no material catalogue change.",
+      "test_state": "passed",
+      "deploy_state": "prepared"
+    },
     {
       "updated_at": "2026-12-26T02:46:10Z",
       "version": "2.30.3",
@@ -537,13 +556,6 @@
       "updated_at": "2026-10-29T03:08:24.290Z",
       "version": "2.26.0",
       "summary": "29 October scan found no material non-duplicate command delta; v2.26.0 remained at 721 commands and passed 22 regression checks.",
-      "test_state": "passed",
-      "deploy_state": "verified"
-    },
-    {
-      "updated_at": "2026-10-28T03:06:08.748Z",
-      "version": "2.26.0",
-      "summary": "28 October scan found no material non-duplicate command delta; v2.26.0 remained at 721 commands and passed 22 regression checks.",
       "test_state": "passed",
       "deploy_state": "verified"
     }
