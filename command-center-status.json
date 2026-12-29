@@ -1,134 +1,143 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-28T02:55:18Z",
+  "updated_at": "2026-12-29T02:54:04Z",
   "release": {
-    "version": "2.30.3",
-    "built_at": "2026-12-20T03:31:35.000Z",
-    "command_count": 754,
+    "version": "2.30.4",
+    "built_at": "2026-12-29T02:53:28Z",
+    "command_count": 755,
     "category_count": 43,
     "bundle_count": 40,
-    "sha256": "81e976a286f612e73e6acd662c6c555259f288ca1b18d025b90017a4b3932d46"
+    "sha256": "8ce0d281208542577558660cc8138027bb326f53cad9083817732577b0cd51d8"
   },
   "pipeline": {
     "scan": {
       "state": "passed",
       "status": "passed",
-      "started_at": "2026-12-28T02:54:20Z",
-      "completed_at": "2026-12-28T02:54:32Z",
-      "pinterest_status": "Reviewed the current creator editorial, December 17 activation reporting, and the 28 December–3 January entry in the 2027 planner. Calendar and public guide examples are editorial, not live search measurements. The linked organization board was unavailable.",
-      "chatgpt_status": "Live GitHub userscript, metadata and status reviewed; existing Drive status matched. v2.30.3 before and after; no material catalogue gap.",
+      "started_at": "2026-12-29T02:52:23Z",
+      "completed_at": "2026-12-29T02:53:28Z",
+      "pinterest_status": "Reviewed official forecast, creator editorial, January planning and a public print-design guide. Editorial examples and forecasts are not live trend-volume measurements.",
+      "chatgpt_status": "Compared the production catalogue and monitor record against the connected mirror. Existing packaging and layout commands do not specify physical finish selection, vendor handoff and proof approval.",
       "trends": [
-        "First Draft planner: achievable resets, simple rituals, organization and actionable vision boards.",
-        "Creator styling: red with purple, checks and plaid, personalized hospitality and analogue keepsakes.",
-        "Public editorial inspiration: small visual trackers and restartable routines. The Great Offline illustrates participatory brand experiences."
+        "Pinterest Predicts: metallic accents and physical-media curation.",
+        "Pinterest Create: colour contrast, plaid and small New Year rituals.",
+        "Public design inspiration: distinguish simulated gold from reflective ink or foil; proof on the target stock."
       ],
-      "commands_added": [],
+      "commands_added": [
+        "/print-finish-brief"
+      ],
       "commands_updated": [],
       "skipped": [
-        "Reset and tracker briefs already fit /taste-discovery-system, /intent-to-action, /zine-editorial-system and /content-lifecycle-system; no date-specific alias.",
-        "Color, pattern and organization variants already fit /emotional-palette, /surface-pattern-system and /spatial-restyle-system.",
-        "Participation-led styling, shot and storyboard planning, UGC and product-ad variants are covered by /irl-activation-system and /trend-to-brand."
+        "Skipped seasonal reset, plaid and palette aliases because existing campaign, pattern and palette commands already cover them.",
+        "Did not add a second preset for metallic image styling, cinematography, UGC or advertising; existing material and campaign commands cover those outputs."
       ],
       "sources": [
         {
-          "title": "Pinterest Newsroom: Inside The Great Offline",
-          "url": "https://newsroom.pinterest.com/news/pinterest-predicts-2027-us/",
-          "status": "indexed article reviewed; dated December 17"
-        },
-        {
-          "title": "Pinterest Create: 2027 content calendar",
-          "url": "https://create.pinterest.com/en-gb/resources/content-calendar-2027/",
-          "status": "opened; First Draft entry reviewed"
+          "title": "Pinterest Newsroom: Pinterest Predicts 2027",
+          "url": "https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-2027/",
+          "status": "opened; annual forecast"
         },
         {
           "title": "Pinterest Create: Trends to try",
           "url": "https://create.pinterest.com/en-gb/creators/trends/",
-          "status": "opened; current editorial themes reviewed"
+          "status": "opened; editorial themes"
         },
         {
-          "title": "Pinterest Guide: Year Long Project Ideas",
-          "url": "https://guide.pinterest.com/diy-and-crafts/year-long-project-ideas/",
-          "status": "opened; public editorial inspiration"
+          "title": "Pinterest Create: 2027 content calendar",
+          "url": "https://create.pinterest.com/en-gb/resources/content-calendar-2027/",
+          "status": "opened; First Draft planning entry"
         },
         {
-          "title": "Pinterest: Aesthetic organization",
-          "url": "https://www.pinterest.com/homedecor/aesthetic-organization/",
-          "status": "linked public inspiration; direct retrieval unavailable"
+          "title": "Pinterest Guide: Best Gold CMYK",
+          "url": "https://guide.pinterest.com/design/best-gold-cmyk/",
+          "status": "indexed text reviewed; editorial production inspiration"
+        },
+        {
+          "title": "Adobe: Prepare documents for color separation",
+          "url": "https://helpx.adobe.com/indesign/desktop/print/color-output-and-separations/prepare-documents-for-color-separation.html",
+          "status": "indexed documentation reviewed; technical corroboration"
         }
       ]
     },
     "build": {
-      "state": "skipped",
-      "started_at": null,
-      "completed_at": null,
-      "detail": "No material catalogue gap; no build performed.",
-      "scope": "Userscript and metadata unchanged"
+      "state": "prepared",
+      "started_at": "2026-12-29T02:53:28Z",
+      "completed_at": "2026-12-29T02:53:28Z",
+      "detail": "One additive command; userscript and monitor build versions bumped and metadata regenerated.",
+      "scope": "v2.30.3 to v2.30.4; 754 to 755 commands"
     },
     "test": {
       "state": "passed",
-      "started_at": "2026-12-28T02:54:39Z",
-      "completed_at": "2026-12-28T02:54:39Z",
-      "detail": "36/36 static checks passed: syntax, versions, exact metadata parity, catalogue integrity, bundles, monitor schema and release SHA-256.",
-      "scope": "v2.30.3; 754 commands, 43 categories, 40 bundles; no browser runtime test"
+      "started_at": "2026-12-29T02:53:28Z",
+      "completed_at": "2026-12-29T02:54:04Z",
+      "detail": "36 static regression checks passed, plus preservation, exact metadata and command-contract assertions.",
+      "scope": "No browser runtime test"
     },
     "deploy": {
-      "state": "verified",
-      "started_at": "2026-12-28T02:55:00Z",
-      "completed_at": "2026-12-28T02:55:18Z",
-      "detail": "Published status to main with a blob-SHA guard. Refetched and matched public raw status, userscript and metadata. Browser installation not checked.",
-      "scope": "GitHub status-only publication; software release unchanged"
+      "state": "prepared",
+      "started_at": "2026-12-29T02:54:04Z",
+      "completed_at": null,
+      "detail": "Atomic release staged; public raw verification pending.",
+      "scope": "Userscript, metadata and monitor record"
     }
   },
   "scan": {
     "state": "passed",
     "status": "passed",
-    "started_at": "2026-12-28T02:54:20Z",
-    "completed_at": "2026-12-28T02:54:32Z",
-    "pinterest_status": "Reviewed the current creator editorial, December 17 activation reporting, and the 28 December–3 January entry in the 2027 planner. Calendar and public guide examples are editorial, not live search measurements. The linked organization board was unavailable.",
-    "chatgpt_status": "Live GitHub userscript, metadata and status reviewed; existing Drive status matched. v2.30.3 before and after; no material catalogue gap.",
+    "started_at": "2026-12-29T02:52:23Z",
+    "completed_at": "2026-12-29T02:53:28Z",
+    "pinterest_status": "Reviewed official forecast, creator editorial, January planning and a public print-design guide. Editorial examples and forecasts are not live trend-volume measurements.",
+    "chatgpt_status": "Compared the production catalogue and monitor record against the connected mirror. Existing packaging and layout commands do not specify physical finish selection, vendor handoff and proof approval.",
     "trends": [
-      "First Draft planner: achievable resets, simple rituals, organization and actionable vision boards.",
-      "Creator styling: red with purple, checks and plaid, personalized hospitality and analogue keepsakes.",
-      "Public editorial inspiration: small visual trackers and restartable routines. The Great Offline illustrates participatory brand experiences."
+      "Pinterest Predicts: metallic accents and physical-media curation.",
+      "Pinterest Create: colour contrast, plaid and small New Year rituals.",
+      "Public design inspiration: distinguish simulated gold from reflective ink or foil; proof on the target stock."
     ],
-    "commands_added": [],
+    "commands_added": [
+      "/print-finish-brief"
+    ],
     "commands_updated": [],
     "skipped": [
-      "Reset and tracker briefs already fit /taste-discovery-system, /intent-to-action, /zine-editorial-system and /content-lifecycle-system; no date-specific alias.",
-      "Color, pattern and organization variants already fit /emotional-palette, /surface-pattern-system and /spatial-restyle-system.",
-      "Participation-led styling, shot and storyboard planning, UGC and product-ad variants are covered by /irl-activation-system and /trend-to-brand."
+      "Skipped seasonal reset, plaid and palette aliases because existing campaign, pattern and palette commands already cover them.",
+      "Did not add a second preset for metallic image styling, cinematography, UGC or advertising; existing material and campaign commands cover those outputs."
     ],
     "sources": [
       {
-        "title": "Pinterest Newsroom: Inside The Great Offline",
-        "url": "https://newsroom.pinterest.com/news/pinterest-predicts-2027-us/",
-        "status": "indexed article reviewed; dated December 17"
-      },
-      {
-        "title": "Pinterest Create: 2027 content calendar",
-        "url": "https://create.pinterest.com/en-gb/resources/content-calendar-2027/",
-        "status": "opened; First Draft entry reviewed"
+        "title": "Pinterest Newsroom: Pinterest Predicts 2027",
+        "url": "https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-2027/",
+        "status": "opened; annual forecast"
       },
       {
         "title": "Pinterest Create: Trends to try",
         "url": "https://create.pinterest.com/en-gb/creators/trends/",
-        "status": "opened; current editorial themes reviewed"
+        "status": "opened; editorial themes"
       },
       {
-        "title": "Pinterest Guide: Year Long Project Ideas",
-        "url": "https://guide.pinterest.com/diy-and-crafts/year-long-project-ideas/",
-        "status": "opened; public editorial inspiration"
+        "title": "Pinterest Create: 2027 content calendar",
+        "url": "https://create.pinterest.com/en-gb/resources/content-calendar-2027/",
+        "status": "opened; First Draft planning entry"
       },
       {
-        "title": "Pinterest: Aesthetic organization",
-        "url": "https://www.pinterest.com/homedecor/aesthetic-organization/",
-        "status": "linked public inspiration; direct retrieval unavailable"
+        "title": "Pinterest Guide: Best Gold CMYK",
+        "url": "https://guide.pinterest.com/design/best-gold-cmyk/",
+        "status": "indexed text reviewed; editorial production inspiration"
+      },
+      {
+        "title": "Adobe: Prepare documents for color separation",
+        "url": "https://helpx.adobe.com/indesign/desktop/print/color-output-and-separations/prepare-documents-for-color-separation.html",
+        "status": "indexed documentation reviewed; technical corroboration"
       }
     ]
   },
-  "action_required": "None. Only the local userscript can observe the installed browser version.",
+  "action_required": "None at this stage.",
   "history": [
+    {
+      "updated_at": "2026-12-29T02:54:04Z",
+      "version": "2.30.4",
+      "summary": "29 December: /print-finish-brief in v2.30.4; 755 commands.",
+      "test_state": "passed",
+      "deploy_state": "prepared"
+    },
     {
       "updated_at": "2026-12-28T02:55:18Z",
       "version": "2.30.3",
@@ -539,13 +548,6 @@
       "updated_at": "2026-10-31T03:07:17.435Z",
       "version": "2.27.0",
       "summary": "31 October scan found no material non-duplicate command delta; v2.27.0 remained at 722 commands and passed 22 regression checks.",
-      "test_state": "passed",
-      "deploy_state": "verified"
-    },
-    {
-      "updated_at": "2026-10-30T03:17:39.892Z",
-      "version": "2.27.0",
-      "summary": "Added /spatial-restyle-system for architecture-locked, reference-led spatial editing; 722 commands and 22 regression checks passed.",
       "test_state": "passed",
       "deploy_state": "verified"
     }
