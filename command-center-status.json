@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-29T02:54:04Z",
+  "updated_at": "2026-12-29T02:54:34Z",
   "release": {
     "version": "2.30.4",
     "built_at": "2026-12-29T02:53:28Z",
@@ -60,7 +60,7 @@
       ]
     },
     "build": {
-      "state": "prepared",
+      "state": "passed",
       "started_at": "2026-12-29T02:53:28Z",
       "completed_at": "2026-12-29T02:53:28Z",
       "detail": "One additive command; userscript and monitor build versions bumped and metadata regenerated.",
@@ -74,10 +74,10 @@
       "scope": "No browser runtime test"
     },
     "deploy": {
-      "state": "prepared",
+      "state": "verified",
       "started_at": "2026-12-29T02:54:04Z",
-      "completed_at": null,
-      "detail": "Atomic release staged; public raw verification pending.",
+      "completed_at": "2026-12-29T02:54:34Z",
+      "detail": "Published userscript, metadata and status atomically under a guarded branch update. Refetched public raw files and matched tested contents and blob identifiers. Browser installation not observed.",
       "scope": "Userscript, metadata and monitor record"
     }
   },
@@ -129,14 +129,14 @@
       }
     ]
   },
-  "action_required": "None at this stage.",
+  "action_required": "No publication action needed. The installed version can only be confirmed locally after any userscript update and reload.",
   "history": [
     {
-      "updated_at": "2026-12-29T02:54:04Z",
+      "updated_at": "2026-12-29T02:54:34Z",
       "version": "2.30.4",
       "summary": "29 December: /print-finish-brief in v2.30.4; 755 commands.",
       "test_state": "passed",
-      "deploy_state": "prepared"
+      "deploy_state": "verified"
     },
     {
       "updated_at": "2026-12-28T02:55:18Z",
