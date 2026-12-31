@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-30T03:10:23Z",
+  "updated_at": "2026-12-31T02:38:53Z",
   "release": {
     "version": "2.30.4",
     "built_at": "2026-12-29T02:53:28Z",
@@ -14,47 +14,42 @@
     "scan": {
       "status": "passed",
       "state": "passed",
-      "started_at": "2026-12-30T03:09:29Z",
-      "completed_at": "2026-12-30T03:09:39Z",
-      "pinterest_status": "Reviewed the annual forecast, creator editorial, seasonal planner and a public design guide. Editorial examples are not measurements of current search demand. The linked collage board was not directly retrievable.",
-      "chatgpt_status": "Compared the current GitHub release and matching Drive status. Version before and after: v2.30.4; no material change.",
+      "started_at": "2026-12-31T02:38:13Z",
+      "completed_at": "2026-12-31T02:38:22Z",
+      "pinterest_status": "Reviewed Pinterest's annual forecast, seasonal planner and public design inspiration. Planner terms and guide examples are editorial signals, not live demand measures. The linked mocktail board could not be opened directly.",
+      "chatgpt_status": "Compared the live GitHub catalogue, metadata and monitor status with the connected mirror. No durable command gap; version before and after: v2.30.4.",
       "trends": [
-        "First Draft: achievable New Year resets and visual planning.",
-        "Creator editorial: red and purple, plaid, hospitality-inspired detail and analogue keepsakes.",
-        "Public design inspiration: prioritize the physical function and durability of a small printed accessory before styling."
+        "First Draft, 28 December–3 January: small resets, vision boards and non-alcoholic hosting.",
+        "Public hospitality inspiration: local flavour cues can inform menu hierarchy, drink imagery and hands-on creator shots.",
+        "Pinterest Predicts DetourCore: a forecast for scenic-route discovery and roadside-inspired creative."
       ],
       "commands_added": [],
       "commands_updated": [],
       "skipped": [
-        "A bookmark-specific command would duplicate /analog-keepsake and /print-finish-brief; keep attachment, stock and legibility as brief inputs.",
-        "New Year trackers and card layouts fit /taste-discovery-system, /zine-editorial-system and /content-lifecycle-system.",
-        "Seasonal styling and its social, image, storyboard, UGC and advertising variants fit /trend-to-brand, /surface-pattern-system and /irl-activation-system."
+        "Seasonal mocktail menu and ad aliases would duplicate /trend-to-brand, /food-light-auto and /product-cinematic; adapt ingredients and styling as brief inputs.",
+        "A scenic-route storyboard or UGC alias would duplicate /roadtrip-ugc and existing storyboard and activation commands.",
+        "Vision-board and planner variations are already covered by /taste-discovery-system and /content-lifecycle-system."
       ],
       "sources": [
         {
           "title": "Pinterest Newsroom: Pinterest Predicts 2027",
           "url": "https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-2027/",
-          "status": "opened; annual forecast"
+          "status": "opened; forecast and DetourCore section reviewed"
         },
         {
-          "title": "Pinterest Create: Trends to try",
-          "url": "https://create.pinterest.com/en-gb/creators/trends/",
-          "status": "opened; creator editorial"
-        },
-        {
-          "title": "Pinterest Create: 2027 content calendar",
+          "title": "Pinterest Create: 2027 planner",
           "url": "https://create.pinterest.com/en-gb/resources/content-calendar-2027/",
-          "status": "opened; First Draft planning entry"
+          "status": "opened; First Draft entry reviewed"
         },
         {
-          "title": "Pinterest Guide: Bookmark ideas",
-          "url": "https://guide.pinterest.com/design/bookmark/",
-          "status": "opened; public examples reviewed via guide"
+          "title": "Pinterest Guide: Indian-inspired mocktails",
+          "url": "https://guide.pinterest.com/food-and-drink/indian-inspired-mocktails/",
+          "status": "opened; editorial inspiration"
         },
         {
-          "title": "Pinterest: Tarot card collages",
-          "url": "https://www.pinterest.com/collages/tarot-cards-collages/",
-          "status": "direct retrieval unavailable"
+          "title": "Pinterest: Throw a mocktail party",
+          "url": "https://www.pinterest.com/food/throw-a-mocktail-party/",
+          "status": "attempted; direct retrieval unavailable"
         }
       ]
     },
@@ -62,73 +57,75 @@
       "state": "skipped",
       "started_at": null,
       "completed_at": null,
-      "detail": "No material catalogue gap.",
-      "scope": "Userscript, metadata and release unchanged"
+      "detail": "No material command change.",
+      "scope": "Userscript and metadata unchanged"
     },
     "test": {
       "state": "passed",
-      "started_at": "2026-12-30T03:09:39Z",
-      "completed_at": "2026-12-30T03:09:46Z",
-      "detail": "36 static checks passed, including syntax, version parity, catalogue and bundle integrity, release SHA-256 and monitor schema.",
-      "scope": "v2.30.4; 755 commands, 43 categories, 40 bundles; no browser runtime test"
+      "started_at": "2026-12-31T02:38:45Z",
+      "completed_at": "2026-12-31T02:38:53Z",
+      "detail": "36 static regression checks passed; syntax, versions, catalogue and bundles, release hash and monitor compatibility.",
+      "scope": "v2.30.4; 755 commands, 43 categories and 40 bundles; no browser runtime test"
     },
     "deploy": {
-      "state": "verified",
-      "started_at": "2026-12-30T03:10:06Z",
-      "completed_at": "2026-12-30T03:10:23Z",
-      "detail": "Guarded status-only publication; public raw status, userscript and metadata matched. Browser installation not checked.",
-      "scope": "GitHub main monitor record"
+      "state": "prepared",
+      "started_at": "2026-12-31T02:38:53Z",
+      "completed_at": null,
+      "detail": "Status-only publication pending public readback.",
+      "scope": "GitHub status only"
     }
   },
   "scan": {
     "status": "passed",
     "state": "passed",
-    "started_at": "2026-12-30T03:09:29Z",
-    "completed_at": "2026-12-30T03:09:39Z",
-    "pinterest_status": "Reviewed the annual forecast, creator editorial, seasonal planner and a public design guide. Editorial examples are not measurements of current search demand. The linked collage board was not directly retrievable.",
-    "chatgpt_status": "Compared the current GitHub release and matching Drive status. Version before and after: v2.30.4; no material change.",
+    "started_at": "2026-12-31T02:38:13Z",
+    "completed_at": "2026-12-31T02:38:22Z",
+    "pinterest_status": "Reviewed Pinterest's annual forecast, seasonal planner and public design inspiration. Planner terms and guide examples are editorial signals, not live demand measures. The linked mocktail board could not be opened directly.",
+    "chatgpt_status": "Compared the live GitHub catalogue, metadata and monitor status with the connected mirror. No durable command gap; version before and after: v2.30.4.",
     "trends": [
-      "First Draft: achievable New Year resets and visual planning.",
-      "Creator editorial: red and purple, plaid, hospitality-inspired detail and analogue keepsakes.",
-      "Public design inspiration: prioritize the physical function and durability of a small printed accessory before styling."
+      "First Draft, 28 December–3 January: small resets, vision boards and non-alcoholic hosting.",
+      "Public hospitality inspiration: local flavour cues can inform menu hierarchy, drink imagery and hands-on creator shots.",
+      "Pinterest Predicts DetourCore: a forecast for scenic-route discovery and roadside-inspired creative."
     ],
     "commands_added": [],
     "commands_updated": [],
     "skipped": [
-      "A bookmark-specific command would duplicate /analog-keepsake and /print-finish-brief; keep attachment, stock and legibility as brief inputs.",
-      "New Year trackers and card layouts fit /taste-discovery-system, /zine-editorial-system and /content-lifecycle-system.",
-      "Seasonal styling and its social, image, storyboard, UGC and advertising variants fit /trend-to-brand, /surface-pattern-system and /irl-activation-system."
+      "Seasonal mocktail menu and ad aliases would duplicate /trend-to-brand, /food-light-auto and /product-cinematic; adapt ingredients and styling as brief inputs.",
+      "A scenic-route storyboard or UGC alias would duplicate /roadtrip-ugc and existing storyboard and activation commands.",
+      "Vision-board and planner variations are already covered by /taste-discovery-system and /content-lifecycle-system."
     ],
     "sources": [
       {
         "title": "Pinterest Newsroom: Pinterest Predicts 2027",
         "url": "https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-2027/",
-        "status": "opened; annual forecast"
+        "status": "opened; forecast and DetourCore section reviewed"
       },
       {
-        "title": "Pinterest Create: Trends to try",
-        "url": "https://create.pinterest.com/en-gb/creators/trends/",
-        "status": "opened; creator editorial"
-      },
-      {
-        "title": "Pinterest Create: 2027 content calendar",
+        "title": "Pinterest Create: 2027 planner",
         "url": "https://create.pinterest.com/en-gb/resources/content-calendar-2027/",
-        "status": "opened; First Draft planning entry"
+        "status": "opened; First Draft entry reviewed"
       },
       {
-        "title": "Pinterest Guide: Bookmark ideas",
-        "url": "https://guide.pinterest.com/design/bookmark/",
-        "status": "opened; public examples reviewed via guide"
+        "title": "Pinterest Guide: Indian-inspired mocktails",
+        "url": "https://guide.pinterest.com/food-and-drink/indian-inspired-mocktails/",
+        "status": "opened; editorial inspiration"
       },
       {
-        "title": "Pinterest: Tarot card collages",
-        "url": "https://www.pinterest.com/collages/tarot-cards-collages/",
-        "status": "direct retrieval unavailable"
+        "title": "Pinterest: Throw a mocktail party",
+        "url": "https://www.pinterest.com/food/throw-a-mocktail-party/",
+        "status": "attempted; direct retrieval unavailable"
       }
     ]
   },
-  "action_required": "None. Browser-installed version was not observed.",
+  "action_required": "None at this stage.",
   "history": [
+    {
+      "updated_at": "2026-12-31T02:38:53Z",
+      "version": "2.30.4",
+      "summary": "31 December Pinterest scan: no catalogue change.",
+      "test_state": "passed",
+      "deploy_state": "prepared"
+    },
     {
       "updated_at": "2026-12-30T03:10:23Z",
       "version": "2.30.4",
@@ -539,13 +536,6 @@
       "updated_at": "2026-11-02T03:29:30.858Z",
       "version": "2.27.0",
       "summary": "2 November scan found no material non-duplicate command delta; v2.27.0 remained at 722 commands and passed 22 regression checks.",
-      "test_state": "passed",
-      "deploy_state": "verified"
-    },
-    {
-      "updated_at": "2026-11-01T03:05:29.769Z",
-      "version": "2.27.0",
-      "summary": "1 November scan found no material non-duplicate command delta; v2.27.0 remained at 722 commands and passed 22 regression checks.",
       "test_state": "passed",
       "deploy_state": "verified"
     }
