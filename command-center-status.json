@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2026-12-31T02:39:05Z",
+  "updated_at": "2027-01-01T02:53:33Z",
   "release": {
     "version": "2.30.4",
     "built_at": "2026-12-29T02:53:28Z",
@@ -12,43 +12,43 @@
   },
   "pipeline": {
     "scan": {
-      "status": "passed",
       "state": "passed",
-      "started_at": "2026-12-31T02:38:13Z",
-      "completed_at": "2026-12-31T02:38:22Z",
-      "pinterest_status": "Reviewed Pinterest's annual forecast, seasonal planner and public design inspiration. Planner terms and guide examples are editorial signals, not live demand measures. The linked mocktail board could not be opened directly.",
-      "chatgpt_status": "Compared the live GitHub catalogue, metadata and monitor status with the connected mirror. No durable command gap; version before and after: v2.30.4.",
+      "status": "passed",
+      "started_at": "2027-01-01T02:52:49Z",
+      "completed_at": "2027-01-01T02:53:01Z",
+      "pinterest_status": "Reviewed the 2027 forecast, January content planner and public design guidance. Calendar topics are editorial planning, not measured live demand. The linked travel inspiration could not be retrieved.",
+      "chatgpt_status": "Read production userscript, metadata, workflow and status; Drive status matched GitHub. No durable gap. Version before and after: v2.30.4.",
       "trends": [
-        "First Draft, 28 December–3 January: small resets, vision boards and non-alcoholic hosting.",
-        "Public hospitality inspiration: local flavour cues can inform menu hierarchy, drink imagery and hands-on creator shots.",
-        "Pinterest Predicts DetourCore: a forecast for scenic-route discovery and roadside-inspired creative."
+        "First Draft: achievable New Year resets and visual planning; Dream State, 4–10 January: vision-board collage, aspirations and red-carpet styling.",
+        "Public design inspiration: choose label density and annotation space based on whether a print is for reference or mark-up.",
+        "Annual forecast: individuality and real-world participation, rather than a current-volume claim."
       ],
       "commands_added": [],
       "commands_updated": [],
       "skipped": [
-        "Seasonal mocktail menu and ad aliases would duplicate /trend-to-brand, /food-light-auto and /product-cinematic; adapt ingredients and styling as brief inputs.",
-        "A scenic-route storyboard or UGC alias would duplicate /roadtrip-ugc and existing storyboard and activation commands.",
-        "Vision-board and planner variations are already covered by /taste-discovery-system and /content-lifecycle-system."
+        "Vision-board and travel-collage variants duplicate /taste-discovery-system, /moodboard and /zine-editorial-system.",
+        "A seasonal design, social, image, storyboard, cinematography, UGC or product-ad preset would repackage /trend-to-brand and /content-lifecycle-system; use the calendar themes as brief inputs.",
+        "Print layout and annotation examples are useful inputs to existing editorial layout workflows, not a separate command."
       ],
       "sources": [
         {
           "title": "Pinterest Newsroom: Pinterest Predicts 2027",
           "url": "https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-2027/",
-          "status": "opened; forecast and DetourCore section reviewed"
+          "status": "opened; forecast reviewed"
         },
         {
-          "title": "Pinterest Create: 2027 planner",
+          "title": "Pinterest Create: 2027 content calendar",
           "url": "https://create.pinterest.com/en-gb/resources/content-calendar-2027/",
-          "status": "opened; First Draft entry reviewed"
+          "status": "opened; First Draft and Dream State entries reviewed"
         },
         {
-          "title": "Pinterest Guide: Indian-inspired mocktails",
-          "url": "https://guide.pinterest.com/food-and-drink/indian-inspired-mocktails/",
-          "status": "opened; editorial inspiration"
+          "title": "Pinterest Guide: Black and white world map",
+          "url": "https://guide.pinterest.com/home-decor/black-and-white-map-of-the-world-with-countries/",
+          "status": "opened; public editorial design examples reviewed"
         },
         {
-          "title": "Pinterest: Throw a mocktail party",
-          "url": "https://www.pinterest.com/food/throw-a-mocktail-party/",
+          "title": "Pinterest: Dream escapes",
+          "url": "https://www.pinterest.com/travel/dream-escapes-for-your-bucket-list/",
           "status": "attempted; direct retrieval unavailable"
         }
       ]
@@ -57,68 +57,75 @@
       "state": "skipped",
       "started_at": null,
       "completed_at": null,
-      "detail": "No material command change.",
+      "detail": "No material catalogue change.",
       "scope": "Userscript and metadata unchanged"
     },
     "test": {
       "state": "passed",
-      "started_at": "2026-12-31T02:38:45Z",
-      "completed_at": "2026-12-31T02:38:53Z",
-      "detail": "36 static regression checks passed; syntax, versions, catalogue and bundles, release hash and monitor compatibility.",
-      "scope": "v2.30.4; 755 commands, 43 categories and 40 bundles; no browser runtime test"
+      "started_at": "2027-01-01T02:53:25Z",
+      "completed_at": "2027-01-01T02:53:33Z",
+      "detail": "36 static regression checks passed; syntax, versions, catalogue and bundles, release SHA-256 and monitor compatibility.",
+      "scope": "v2.30.4; 755 commands, 43 categories, 40 bundles; no browser runtime test"
     },
     "deploy": {
-      "state": "verified",
-      "started_at": "2026-12-31T02:38:53Z",
-      "completed_at": "2026-12-31T02:39:05Z",
-      "detail": "Guarded status-only publication. Public raw userscript, metadata and monitor record matched checked contents; no browser installation claim.",
+      "state": "prepared",
+      "started_at": "2027-01-01T02:53:33Z",
+      "completed_at": null,
+      "detail": "Status-only publication pending public raw verification.",
       "scope": "GitHub status only"
     }
   },
   "scan": {
-    "status": "passed",
     "state": "passed",
-    "started_at": "2026-12-31T02:38:13Z",
-    "completed_at": "2026-12-31T02:38:22Z",
-    "pinterest_status": "Reviewed Pinterest's annual forecast, seasonal planner and public design inspiration. Planner terms and guide examples are editorial signals, not live demand measures. The linked mocktail board could not be opened directly.",
-    "chatgpt_status": "Compared the live GitHub catalogue, metadata and monitor status with the connected mirror. No durable command gap; version before and after: v2.30.4.",
+    "status": "passed",
+    "started_at": "2027-01-01T02:52:49Z",
+    "completed_at": "2027-01-01T02:53:01Z",
+    "pinterest_status": "Reviewed the 2027 forecast, January content planner and public design guidance. Calendar topics are editorial planning, not measured live demand. The linked travel inspiration could not be retrieved.",
+    "chatgpt_status": "Read production userscript, metadata, workflow and status; Drive status matched GitHub. No durable gap. Version before and after: v2.30.4.",
     "trends": [
-      "First Draft, 28 December–3 January: small resets, vision boards and non-alcoholic hosting.",
-      "Public hospitality inspiration: local flavour cues can inform menu hierarchy, drink imagery and hands-on creator shots.",
-      "Pinterest Predicts DetourCore: a forecast for scenic-route discovery and roadside-inspired creative."
+      "First Draft: achievable New Year resets and visual planning; Dream State, 4–10 January: vision-board collage, aspirations and red-carpet styling.",
+      "Public design inspiration: choose label density and annotation space based on whether a print is for reference or mark-up.",
+      "Annual forecast: individuality and real-world participation, rather than a current-volume claim."
     ],
     "commands_added": [],
     "commands_updated": [],
     "skipped": [
-      "Seasonal mocktail menu and ad aliases would duplicate /trend-to-brand, /food-light-auto and /product-cinematic; adapt ingredients and styling as brief inputs.",
-      "A scenic-route storyboard or UGC alias would duplicate /roadtrip-ugc and existing storyboard and activation commands.",
-      "Vision-board and planner variations are already covered by /taste-discovery-system and /content-lifecycle-system."
+      "Vision-board and travel-collage variants duplicate /taste-discovery-system, /moodboard and /zine-editorial-system.",
+      "A seasonal design, social, image, storyboard, cinematography, UGC or product-ad preset would repackage /trend-to-brand and /content-lifecycle-system; use the calendar themes as brief inputs.",
+      "Print layout and annotation examples are useful inputs to existing editorial layout workflows, not a separate command."
     ],
     "sources": [
       {
         "title": "Pinterest Newsroom: Pinterest Predicts 2027",
         "url": "https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-2027/",
-        "status": "opened; forecast and DetourCore section reviewed"
+        "status": "opened; forecast reviewed"
       },
       {
-        "title": "Pinterest Create: 2027 planner",
+        "title": "Pinterest Create: 2027 content calendar",
         "url": "https://create.pinterest.com/en-gb/resources/content-calendar-2027/",
-        "status": "opened; First Draft entry reviewed"
+        "status": "opened; First Draft and Dream State entries reviewed"
       },
       {
-        "title": "Pinterest Guide: Indian-inspired mocktails",
-        "url": "https://guide.pinterest.com/food-and-drink/indian-inspired-mocktails/",
-        "status": "opened; editorial inspiration"
+        "title": "Pinterest Guide: Black and white world map",
+        "url": "https://guide.pinterest.com/home-decor/black-and-white-map-of-the-world-with-countries/",
+        "status": "opened; public editorial design examples reviewed"
       },
       {
-        "title": "Pinterest: Throw a mocktail party",
-        "url": "https://www.pinterest.com/food/throw-a-mocktail-party/",
+        "title": "Pinterest: Dream escapes",
+        "url": "https://www.pinterest.com/travel/dream-escapes-for-your-bucket-list/",
         "status": "attempted; direct retrieval unavailable"
       }
     ]
   },
-  "action_required": "None. Browser-installed version can only be confirmed locally.",
+  "action_required": "None at this stage.",
   "history": [
+    {
+      "updated_at": "2027-01-01T02:53:33Z",
+      "version": "2.30.4",
+      "summary": "1 January Pinterest scan: no catalogue change.",
+      "test_state": "passed",
+      "deploy_state": "prepared"
+    },
     {
       "updated_at": "2026-12-31T02:39:05Z",
       "version": "2.30.4",
@@ -529,13 +536,6 @@
       "updated_at": "2026-11-03T03:25:35.763Z",
       "version": "2.28.0",
       "summary": "Added /surface-pattern-system for repeat architecture, scale, mixing, application and QA; 723 commands passed 22 regression checks.",
-      "test_state": "passed",
-      "deploy_state": "verified"
-    },
-    {
-      "updated_at": "2026-11-02T03:29:30.858Z",
-      "version": "2.27.0",
-      "summary": "2 November scan found no material non-duplicate command delta; v2.27.0 remained at 722 commands and passed 22 regression checks.",
       "test_state": "passed",
       "deploy_state": "verified"
     }
