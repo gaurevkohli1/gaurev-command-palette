@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "gaurev-command-palette",
-  "updated_at": "2027-01-01T02:53:45Z",
+  "updated_at": "2027-01-02T03:22:01Z",
   "release": {
     "version": "2.30.4",
     "built_at": "2026-12-29T02:53:28Z",
@@ -14,41 +14,41 @@
     "scan": {
       "state": "passed",
       "status": "passed",
-      "started_at": "2027-01-01T02:52:49Z",
-      "completed_at": "2027-01-01T02:53:01Z",
-      "pinterest_status": "Reviewed the 2027 forecast, January content planner and public design guidance. Calendar topics are editorial planning, not measured live demand. The linked travel inspiration could not be retrieved.",
-      "chatgpt_status": "Read production userscript, metadata, workflow and status; Drive status matched GitHub. No durable gap. Version before and after: v2.30.4.",
+      "started_at": "2027-01-02T03:21:24Z",
+      "completed_at": "2027-01-02T03:21:32Z",
+      "pinterest_status": "Reviewed the official annual forecast, January planner and public Guides design index. Forecast and planner topics are not live demand measurements. The linked Hard Copy board was not directly retrievable.",
+      "chatgpt_status": "Read the production userscript, metadata, status and workflow. No material command gap; version before and after: v2.30.4.",
       "trends": [
-        "First Draft: achievable New Year resets and visual planning; Dream State, 4–10 January: vision-board collage, aspirations and red-carpet styling.",
-        "Public design inspiration: choose label density and annotation space based on whether a print is for reference or mark-up.",
-        "Annual forecast: individuality and real-world participation, rather than a current-volume claim."
+        "Hard Copy forecast: display physical collections as curated exhibits, including magazines, recordings and ephemera.",
+        "Dream State planner for 4–10 January: vision-board collage and aspirational imagery.",
+        "Public design inspiration: metallic print finishes and handmade paper goods; editorial reference, not trend telemetry."
       ],
       "commands_added": [],
       "commands_updated": [],
       "skipped": [
-        "Vision-board and travel-collage variants duplicate /taste-discovery-system, /moodboard and /zine-editorial-system.",
-        "A seasonal design, social, image, storyboard, cinematography, UGC or product-ad preset would repackage /trend-to-brand and /content-lifecycle-system; use the calendar themes as brief inputs.",
-        "Print layout and annotation examples are useful inputs to existing editorial layout workflows, not a separate command."
+        "Physical-media display styling fits /spatial-restyle-system; layouts and keepsakes fit /zine-editorial-system and /analog-keepsake; production proofing fits /print-finish-brief.",
+        "Vision boards and visual planning fit /taste-discovery-system and /content-lifecycle-system.",
+        "A display-themed social, still, image-edit, storyboard, UGC or product-ad preset would duplicate existing /trend-to-brand and /irl-activation-system workflows."
       ],
       "sources": [
         {
           "title": "Pinterest Newsroom: Pinterest Predicts 2027",
           "url": "https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-2027/",
-          "status": "opened; forecast reviewed"
+          "status": "opened; Hard Copy forecast reviewed"
         },
         {
           "title": "Pinterest Create: 2027 content calendar",
           "url": "https://create.pinterest.com/en-gb/resources/content-calendar-2027/",
-          "status": "opened; First Draft and Dream State entries reviewed"
+          "status": "opened; Dream State entry reviewed"
         },
         {
-          "title": "Pinterest Guide: Black and white world map",
-          "url": "https://guide.pinterest.com/home-decor/black-and-white-map-of-the-world-with-countries/",
-          "status": "opened; public editorial design examples reviewed"
+          "title": "Pinterest Guides: design index",
+          "url": "https://guide.pinterest.com/",
+          "status": "opened; public editorial topics reviewed"
         },
         {
-          "title": "Pinterest: Dream escapes",
-          "url": "https://www.pinterest.com/travel/dream-escapes-for-your-bucket-list/",
+          "title": "Pinterest: Hard Copy inspiration",
+          "url": "https://www.pinterest.com/pinterestpredictsuk/hard-copy-is-for-analog-lovers/",
           "status": "attempted; direct retrieval unavailable"
         }
       ]
@@ -62,63 +62,70 @@
     },
     "test": {
       "state": "passed",
-      "started_at": "2027-01-01T02:53:25Z",
-      "completed_at": "2027-01-01T02:53:33Z",
-      "detail": "36 static regression checks passed; syntax, versions, catalogue and bundles, release SHA-256 and monitor compatibility.",
+      "started_at": "2027-01-02T03:21:52Z",
+      "completed_at": "2027-01-02T03:22:01Z",
+      "detail": "36 static checks passed: syntax, versions, catalogue, bundles, release hash and monitor compatibility.",
       "scope": "v2.30.4; 755 commands, 43 categories, 40 bundles; no browser runtime test"
     },
     "deploy": {
-      "state": "verified",
-      "started_at": "2027-01-01T02:53:33Z",
-      "completed_at": "2027-01-01T02:53:45Z",
-      "detail": "Guarded status-only publication. Public raw userscript, metadata and monitor record matched checked contents; no browser installation claim.",
+      "state": "prepared",
+      "started_at": "2027-01-02T03:22:01Z",
+      "completed_at": null,
+      "detail": "Status-only publication pending public raw verification.",
       "scope": "GitHub status only"
     }
   },
   "scan": {
     "state": "passed",
     "status": "passed",
-    "started_at": "2027-01-01T02:52:49Z",
-    "completed_at": "2027-01-01T02:53:01Z",
-    "pinterest_status": "Reviewed the 2027 forecast, January content planner and public design guidance. Calendar topics are editorial planning, not measured live demand. The linked travel inspiration could not be retrieved.",
-    "chatgpt_status": "Read production userscript, metadata, workflow and status; Drive status matched GitHub. No durable gap. Version before and after: v2.30.4.",
+    "started_at": "2027-01-02T03:21:24Z",
+    "completed_at": "2027-01-02T03:21:32Z",
+    "pinterest_status": "Reviewed the official annual forecast, January planner and public Guides design index. Forecast and planner topics are not live demand measurements. The linked Hard Copy board was not directly retrievable.",
+    "chatgpt_status": "Read the production userscript, metadata, status and workflow. No material command gap; version before and after: v2.30.4.",
     "trends": [
-      "First Draft: achievable New Year resets and visual planning; Dream State, 4–10 January: vision-board collage, aspirations and red-carpet styling.",
-      "Public design inspiration: choose label density and annotation space based on whether a print is for reference or mark-up.",
-      "Annual forecast: individuality and real-world participation, rather than a current-volume claim."
+      "Hard Copy forecast: display physical collections as curated exhibits, including magazines, recordings and ephemera.",
+      "Dream State planner for 4–10 January: vision-board collage and aspirational imagery.",
+      "Public design inspiration: metallic print finishes and handmade paper goods; editorial reference, not trend telemetry."
     ],
     "commands_added": [],
     "commands_updated": [],
     "skipped": [
-      "Vision-board and travel-collage variants duplicate /taste-discovery-system, /moodboard and /zine-editorial-system.",
-      "A seasonal design, social, image, storyboard, cinematography, UGC or product-ad preset would repackage /trend-to-brand and /content-lifecycle-system; use the calendar themes as brief inputs.",
-      "Print layout and annotation examples are useful inputs to existing editorial layout workflows, not a separate command."
+      "Physical-media display styling fits /spatial-restyle-system; layouts and keepsakes fit /zine-editorial-system and /analog-keepsake; production proofing fits /print-finish-brief.",
+      "Vision boards and visual planning fit /taste-discovery-system and /content-lifecycle-system.",
+      "A display-themed social, still, image-edit, storyboard, UGC or product-ad preset would duplicate existing /trend-to-brand and /irl-activation-system workflows."
     ],
     "sources": [
       {
         "title": "Pinterest Newsroom: Pinterest Predicts 2027",
         "url": "https://newsroom.pinterest.com/en-gb/news/pinterest-predicts-2027/",
-        "status": "opened; forecast reviewed"
+        "status": "opened; Hard Copy forecast reviewed"
       },
       {
         "title": "Pinterest Create: 2027 content calendar",
         "url": "https://create.pinterest.com/en-gb/resources/content-calendar-2027/",
-        "status": "opened; First Draft and Dream State entries reviewed"
+        "status": "opened; Dream State entry reviewed"
       },
       {
-        "title": "Pinterest Guide: Black and white world map",
-        "url": "https://guide.pinterest.com/home-decor/black-and-white-map-of-the-world-with-countries/",
-        "status": "opened; public editorial design examples reviewed"
+        "title": "Pinterest Guides: design index",
+        "url": "https://guide.pinterest.com/",
+        "status": "opened; public editorial topics reviewed"
       },
       {
-        "title": "Pinterest: Dream escapes",
-        "url": "https://www.pinterest.com/travel/dream-escapes-for-your-bucket-list/",
+        "title": "Pinterest: Hard Copy inspiration",
+        "url": "https://www.pinterest.com/pinterestpredictsuk/hard-copy-is-for-analog-lovers/",
         "status": "attempted; direct retrieval unavailable"
       }
     ]
   },
-  "action_required": "None. Browser-installed version can only be confirmed locally.",
+  "action_required": "None at this stage.",
   "history": [
+    {
+      "updated_at": "2027-01-02T03:22:01Z",
+      "version": "2.30.4",
+      "summary": "2 January Pinterest scan: no catalogue change.",
+      "test_state": "passed",
+      "deploy_state": "prepared"
+    },
     {
       "updated_at": "2027-01-01T02:53:45Z",
       "version": "2.30.4",
@@ -529,13 +536,6 @@
       "updated_at": "2026-11-04T03:17:21.620Z",
       "version": "2.28.0",
       "summary": "4 November scan found no material non-duplicate command delta; v2.28.0 remained at 723 commands and passed 22 regression checks.",
-      "test_state": "passed",
-      "deploy_state": "verified"
-    },
-    {
-      "updated_at": "2026-11-03T03:25:35.763Z",
-      "version": "2.28.0",
-      "summary": "Added /surface-pattern-system for repeat architecture, scale, mixing, application and QA; 723 commands passed 22 regression checks.",
       "test_state": "passed",
       "deploy_state": "verified"
     }
